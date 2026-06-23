@@ -1,0 +1,132 @@
+[
+  {
+    "label": "T-slot bolts",
+    "source": "block_mold_cavity",
+    "target": "vibration_table_top"
+  },
+  {
+    "label": "m3_mounting_screws",
+    "source": "display_bezel",
+    "target": "controller_enclosure"
+  },
+  {
+    "label": "threaded inserts",
+    "source": "brass_standoffs",
+    "target": "controller_enclosure"
+  },
+  {
+    "label": "t_slot_nuts",
+    "source": "sensor_shield_mount",
+    "target": "curing_rack_frame"
+  },
+  {
+    "label": "quick-release clamps",
+    "source": "mixing_trough",
+    "target": "vibration_table_top"
+  },
+  {
+    "label": "clamping bracket",
+    "source": "moisture_probe_mount",
+    "target": "mixing_trough"
+  },
+  {
+    "label": "m3_mounting_screws",
+    "source": "load_cell_amplifier_mount",
+    "target": "controller_enclosure"
+  },
+  {
+    "label": "mount",
+    "source": "controller_enclosure",
+    "target": "main_process_controller"
+  },
+  {
+    "label": "mount",
+    "source": "sensor_shield_mount",
+    "target": "curing_temp_humidity"
+  },
+  {
+    "label": "mount",
+    "source": "display_bezel",
+    "target": "batch_status_display"
+  },
+  {
+    "label": "mount",
+    "source": "load_cell_amplifier_mount",
+    "target": "load_cell_amplifier"
+  },
+  {
+    "label": "mount",
+    "source": "moisture_probe_mount",
+    "target": "moisture_probe"
+  },
+  {
+    "source": "ssr_mount",
+    "target": "controller_enclosure",
+    "label": "m3_mounting_screws"
+  },
+  {
+    "source": "vibration_ssr",
+    "target": "ssr_mount",
+    "label": "M4 machine screws"
+  },
+  {
+    "source": "rotary_indexer_base",
+    "target": "vibration_table_top",
+    "label": "Heavy duty base bolts"
+  },
+  {
+    "source": "indexing_stepper_motor",
+    "target": "rotary_indexer_base",
+    "label": "Timing belt and pulley"
+  },
+  {
+    "source": "conveyor_tunnel_frame",
+    "target": "curing_rack_frame",
+    "label": "Integrated coupling brackets"
+  },
+  {
+    "source": "conveyor_motor",
+    "target": "conveyor_tunnel_frame",
+    "label": "Motor mount plate"
+  },
+  {
+    "source": "block_mold_cavity",
+    "target": "rotary_indexer_base",
+    "label": "M8 locating pins"
+  },
+  {
+    "source": "mist_nozzle_array",
+    "target": "conveyor_tunnel_frame",
+    "label": "Top rail mounts"
+  },
+  {
+    "source": "proximity_index_sensor",
+    "target": "rotary_indexer_base",
+    "label": "Adjustable mounting bracket"
+  },
+  {
+    "source": "high_speed_piston",
+    "target": "rotary_indexer_base",
+    "label": "M12 structural bolts"
+  },
+  {
+    "source": "feed_hopper",
+    "target": "screw_conveyor_housing",
+    "label": "clamping flange"
+  },
+  {
+    "source": "screw_conveyor_housing",
+    "target": "rotary_indexer_base",
+    "label": "weldment/bracket"
+  },
+  {
+    "source": "slurry_feeder_motor",
+    "target": "screw_conveyor_housing",
+    "label": "motor mount flange"
+  },
+  {
+    "source": "piston_relay_module",
+    "target": "controller_enclosure",
+    "label": "M3 standoffs"
+  }
+]

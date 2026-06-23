@@ -1,0 +1,217 @@
+[
+  {
+    "type": "power",
+    "label": "Main Logic Power",
+    "source": "system_power_supply",
+    "target": "main_process_controller",
+    "current": "3A",
+    "voltage": "5V"
+  },
+  {
+    "type": "power",
+    "source": "main_process_controller",
+    "target": "load_cell_amplifier",
+    "current": "100mA",
+    "voltage": "5V"
+  },
+  {
+    "type": "power",
+    "source": "main_process_controller",
+    "target": "curing_temp_humidity",
+    "current": "10mA",
+    "voltage": "3.3V"
+  },
+  {
+    "type": "power",
+    "source": "main_process_controller",
+    "target": "moisture_probe",
+    "current": "50mA",
+    "voltage": "5V"
+  },
+  {
+    "type": "power",
+    "source": "main_process_controller",
+    "target": "batch_status_display",
+    "current": "500mA",
+    "voltage": "5V"
+  },
+  {
+    "type": "data",
+    "label": "Weight Data Serial",
+    "source": "load_cell_amplifier",
+    "target": "main_process_controller",
+    "protocol": "gpio",
+    "sourcePin": "DT",
+    "targetPin": "GPIO_4"
+  },
+  {
+    "type": "data",
+    "label": "Weight Clock",
+    "source": "load_cell_amplifier",
+    "target": "main_process_controller",
+    "protocol": "gpio",
+    "sourcePin": "SCK",
+    "targetPin": "GPIO_5"
+  },
+  {
+    "type": "data",
+    "label": "Environment One-Wire",
+    "source": "curing_temp_humidity",
+    "target": "main_process_controller",
+    "protocol": "gpio",
+    "sourcePin": "Data",
+    "targetPin": "GPIO_17"
+  },
+  {
+    "type": "data",
+    "label": "Mix Moisture Level",
+    "source": "moisture_probe",
+    "target": "main_process_controller",
+    "protocol": "analog",
+    "sourcePin": "AUO",
+    "targetPin": "GPIO_26_ADC0"
+  },
+  {
+    "type": "data",
+    "label": "UI Video Feed",
+    "source": "main_process_controller",
+    "target": "batch_status_display",
+    "protocol": "dsi",
+    "sourcePin": "MIPI-DSI",
+    "targetPin": "DSI Ribbon"
+  },
+  {
+    "source": "main_process_controller",
+    "target": "vibration_ssr",
+    "type": "data",
+    "sourcePin": "GPIO_18",
+    "targetPin": "Input+",
+    "voltage": "3.3V/5VPWM"
+  },
+  {
+    "source": "vibration_ssr",
+    "target": "vibration_table_top",
+    "type": "power",
+    "sourcePin": "Output+",
+    "targetPin": "Motor+",
+    "voltage": "24V"
+  },
+  {
+    "source": "system_power_supply",
+    "target": "vibration_ssr",
+    "type": "power",
+    "sourcePin": "+V",
+    "targetPin": "Output-",
+    "voltage": "24V"
+  },
+  {
+    "source": "high_power_24v_supply",
+    "target": "stepper_driver_high_volt",
+    "type": "power",
+    "sourcePin": "V-",
+    "targetPin": "VDC",
+    "voltage": "24V"
+  },
+  {
+    "source": "high_power_24v_supply",
+    "target": "conveyor_motor",
+    "type": "power",
+    "sourcePin": "V-",
+    "targetPin": "Positive",
+    "voltage": "24V"
+  },
+  {
+    "source": "main_process_controller",
+    "target": "stepper_driver_high_volt",
+    "type": "data",
+    "sourcePin": "GPIO_12",
+    "targetPin": "PUL-",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "main_process_controller",
+    "target": "stepper_driver_high_volt",
+    "type": "data",
+    "sourcePin": "GPIO_13",
+    "targetPin": "DIR-",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "stepper_driver_high_volt",
+    "target": "indexing_stepper_motor",
+    "type": "power",
+    "sourcePin": "A-",
+    "targetPin": "A-"
+  },
+  {
+    "source": "main_process_controller",
+    "target": "proximity_index_sensor",
+    "type": "data",
+    "sourcePin": "GPIO_16",
+    "targetPin": "Signal",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "main_process_controller",
+    "target": "conveyor_motor",
+    "type": "data",
+    "sourcePin": "GPIO_20",
+    "targetPin": "Negative",
+    "voltage": "24V (via SSR)"
+  },
+  {
+    "source": "high_power_24v_supply",
+    "target": "proximity_index_sensor",
+    "type": "power",
+    "sourcePin": "V-",
+    "targetPin": "VCC",
+    "voltage": "24V"
+  },
+  {
+    "source": "high_power_48v_supply",
+    "target": "piston_relay_module",
+    "type": "power",
+    "sourcePin": "+V",
+    "targetPin": "COM1",
+    "voltage": "48V"
+  },
+  {
+    "source": "piston_relay_module",
+    "target": "high_speed_piston",
+    "type": "power",
+    "sourcePin": "NO1",
+    "targetPin": "P+"
+  },
+  {
+    "source": "main_process_controller",
+    "target": "piston_relay_module",
+    "type": "data",
+    "sourcePin": "GPIO_23",
+    "targetPin": "IN1",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "main_process_controller",
+    "target": "slurry_feeder_motor",
+    "type": "data",
+    "sourcePin": "GPIO_27",
+    "targetPin": "PWM",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "high_power_48v_supply",
+    "target": "slurry_feeder_motor",
+    "type": "power",
+    "sourcePin": "+V",
+    "targetPin": "VCC",
+    "voltage": "48V"
+  },
+  {
+    "source": "high_power_24v_supply",
+    "target": "piston_relay_module",
+    "type": "power",
+    "sourcePin": "V-",
+    "targetPin": "VCC",
+    "voltage": "24V"
+  }
+]

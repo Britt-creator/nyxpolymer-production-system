@@ -1,0 +1,1795 @@
+{
+  "plan": "- Mixing and compression system including manual hydraulic press, HDPE or steel block molds with 1-2 degree taper, and vibrating table for material compaction.\n- Liquid activation and spraying equipment consisting of temperature-controlled mixing troughs, chemical-resistant hand sprayers, and a curing rack system.\n- Structural components including M3 mounting hardware, T-slot nuts for framing, and brass standoffs for the logic enclosure.\n- Central Logic Unit housing a Raspberry Pi 4 for monitoring batch consistency and environmental sensors for curing room management.\n- 3D-printed modular infrastructure shells and helical road supports to simulate urban integration of the composite material.\n- High-intensity RGBW LED light sources and fiber optic manifolds to visualize ecological flow patterns within the cast stone structures.",
+  "nodes": [
+    {
+      "id": "main_process_controller",
+      "name": "Process Monitoring Station",
+      "pins": [
+        "GPIO",
+        "USB-C",
+        "HDMI",
+        "Ethernet",
+        "MIPI-CSI",
+        "GPIO_23",
+        "GPIO_18",
+        "GPIO_4",
+        "GPIO_5",
+        "GPIO_17",
+        "GPIO_26_ADC0",
+        "GPIO_27",
+        "MIPI-DSI",
+        "GPIO_12",
+        "GPIO_13",
+        "GPIO_16",
+        "GPIO_20"
+      ],
+      "type": "mcu",
+      "partId": "0eadbfad-70e2-4907-948c-e4dae67aae5d",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Raspberry+Pi+4+Model+B+%284GB%29&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://m.media-amazon.com/images/I/415S0PcseXL._SL500_.jpg",
+      "quantity": 1,
+      "research": {
+        "specs": [
+          {
+            "label": "USB",
+            "value": "USB 2.0 (2), USB 3.0 (2)"
+          },
+          {
+            "label": "pins",
+            "value": "5V,3.3V,GND,GPIO2,GPIO3,GPIO4,GPIO5,GPIO6,GPIO7,GPIO8,GPIO9,GPIO10,GPIO11,GPIO12,GPIO13,GPIO14,GPIO15,GPIO16,GPIO17,GPIO18,GPIO19,GPIO20,GPIO21,GPIO22,GPIO23,GPIO24,GPIO25,GPIO26,GPIO27"
+          },
+          {
+            "label": "Speed",
+            "value": "1.5GHz"
+          },
+          {
+            "label": "Contents",
+            "value": "-"
+          },
+          {
+            "label": "Ethernet",
+            "value": "GbE"
+          },
+          {
+            "label": "Form Factor",
+            "value": "-"
+          },
+          {
+            "label": "Cooling Type",
+            "value": "-"
+          },
+          {
+            "label": "Power (Watts)",
+            "value": "-"
+          },
+          {
+            "label": "Video Outputs",
+            "value": "CSI, DSI, HDMI"
+          },
+          {
+            "label": "Core Processor",
+            "value": "Broadcom BCM2711 ARM Cortex-A72"
+          },
+          {
+            "label": "Watchdog Timer",
+            "value": "-"
+          },
+          {
+            "label": "Number of Cores",
+            "value": "4"
+          },
+          {
+            "label": "Size / Dimension",
+            "value": "3.346\" x 2.205\" (85.00mm x 56.00mm)"
+          },
+          {
+            "label": "Digital I/O Lines",
+            "value": "40"
+          },
+          {
+            "label": "Storage Interface",
+            "value": "MicroSD"
+          },
+          {
+            "label": "Expansion Site/Bus",
+            "value": "-"
+          },
+          {
+            "label": "Analog Input:Output",
+            "value": "-"
+          },
+          {
+            "label": "Operating Temperature",
+            "value": "0°C ~ 50°C"
+          },
+          {
+            "label": "RAM Capacity/Installed",
+            "value": "4GB/4GB"
+          }
+        ],
+        "sourcing": [
+          {
+            "url": "https://www.adafruit.com/product/4027",
+            "price": "$25",
+            "vendor": "Adafruit"
+          },
+          {
+            "url": "https://www.digikey.com/en/products/detail/raspberry-pi/SC0194-9/10258781",
+            "price": "$100",
+            "vendor": "DigiKey"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B07V5JTMV9?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$149.98",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005002668353357.html?pdp_npi=6%40dis%21USD%21106.82%21106.82%21%21%21724.22%21724.22%21%402140d36217793302416023829e1132%2112000033660204498%21affd%21%21%21%211%210%21",
+            "price": "$106.82",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B07TC2BK1X?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$124.21",
+            "vendor": "Amazon"
+          }
+        ],
+        "datasheetUrl": "//mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7844/SC0192%289%29.pdf"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B07V5JTMV9?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "85x56x17mm",
+      "description": "SBC 1.5GHZ 4 CORE 4GB PI 4 MOD B",
+      "productName": "Raspberry Pi 4 Model B (4GB)",
+      "purchaseUrl": "https://www.digikey.com/en/products/detail/raspberry-pi/RASPBERRY-PI-4-B-4GB/10258743",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0Jxwo4zRYEy8cgdMy9eZbTv6Y0CbEBtu2Pd1pSrxS4PpGfQcAvWie09RqrJOsTPRzQ5kwFw5O70L5cfLplHxdQdGGHGbBsoITjIqRC6MvOxaziElkpAffXnIIS5hgbZz64WIazid05uESyzEb1kYziz5G4AmhSJ55qegmlNdBoMcU93CoCPMIMw8r5vaVlcxguXbSc6J1i6L5fb9A6Hn0AVHfzC78p1rmuqURAQm4dAXqXxz9af6TRcHF68FIMOyrWi01Ylx6Up2ej6QxZLywHfUS7Ue5hjpwM3JKmBM4skVfw4orJY6XrHkbe31kpboeVzqVMYNrSERCUFZgAIHM4TOP7dtoI4RiTV59XCGtxAxU5KmbQOM0wBiauCqo0R5hWEbb3WqrEDVCt4yBQVh5IvNLIO8aqoMtxL3GSaGbexoKoKR9d9HBadXNdLchfSoN02FvUgNEK8AyPn4NWg5M6HVF4hU9L9bvvGIXGbtou4AYx7OLG3dGy5EJq9XKfVGqwPMTNoffY9PMr2p8tqzkxsiv9RuRQ0xU3146TIPxQXjtmI9Xl2SZZYuMa4zfiC003ijbDO2eXWvN9VwMkgrNkEPaFAbpuYjGPKHiq3xQGPLnHwRg7AmfvHIGe6sacFhZZHy6sS2TLPn7yv71PqC0PxNxz",
+      "estimatedCost": 55
+    },
+    {
+      "id": "load_cell_amplifier",
+      "name": "Weight/Force ADC",
+      "pins": [
+        "VCC",
+        "GND",
+        "DT",
+        "SCK",
+        "E+",
+        "E-",
+        "A+",
+        "A-"
+      ],
+      "type": "module",
+      "partId": "f060f139-68b2-4a2a-b646-8287b7c66514",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=HX711+Load+Cell+Amplifier&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://m.media-amazon.com/images/I/41MtK2--YAL._SL500_.jpg",
+      "quantity": 1,
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "VCC,GND,DT,SCK"
+          }
+        ],
+        "sourcing": [
+          {
+            "url": "https://www.aliexpress.com/item/1005010026325539.html?pdp_npi=6%40dis%21USD%2113.57%216.51%21%21%2191.75%2144.04%21%40214114e317793420140437920e0edb%2112000050873438431%21affd%21%21%21%211%210%21",
+            "price": "$6.51",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B079LVMC6X?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$11.5",
+            "vendor": "Amazon"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B079LVMC6X?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "35x20x3mm",
+      "description": "Amplifies the signal from the load cell for the microcontroller.",
+      "productName": "HX711 Load Cell Amplifier",
+      "purchaseUrl": "https://www.sparkfun.com/products/13879",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxQQS5RTAJ9Vx5eoJDco292eqXG40DMdDHv9OMjMVOE39rxz39U60yu4pvGjU8Qa5OR9ZnTZLsQ6RmgPZdTPjW6KeiOrAonWtCgyYODGhrfrOpH2uKf92oTPlUmpk5K2vKR4FS6wghpAz0oeGZ9gOz7KJFg0UEonoJtKCBwhUnhtYWZlsyorguOCHzxsOPYNrLa2r7Oqxgk3zZkcWiHgyk5gVCvxfy2LAjJfvcgJaxCafqQWG6OCQ0V1XuF5xADdli3pO93qlsYADfaItPUbtvH9Mcrstczx7kbXqy7hENbQn5Mx0DdwkX1vw9WHinoX9RqwIBv9TzvcrlROLpu4Md6asSNxgK8e0SXk2jq3CRxigP2EGlNSl4Q40WlJdL37XADXrKGvgzmF7Ar1U6mz9VYVU90T8wjZfSECSFKUO4q43fbVBKjkUbWFZ5gmOa5z8doYdeRo6YMfgB6LiqzfcahRYb2SesdmH7i60YvSTeSyrIHDP7djMvWt4ux2jnTUK7JOG1kuFDYEpQZtrMMso5Fy2fNFE8c7qj1C9dzY0GRN5F1WLQsJjV2en6kUS8ZoxSNtufpftSJRg52lPEnHImXlitvgHrbaJQRPkqf3Sk5TLtcdIOTErzhRrL3g74gha7JKRpiUEqmGyLztyURRdDjK3",
+      "estimatedCost": 5
+    },
+    {
+      "id": "curing_temp_humidity",
+      "name": "Cure Chamber Monitor",
+      "pins": [
+        "VCC",
+        "Data",
+        "GND"
+      ],
+      "type": "sensor",
+      "partId": "46fdbfd9-c506-42bf-81a7-e3996e037c29",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=DHT22+Temperature+%26+Humidity+Sensor&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://cdn-shop.adafruit.com/640x480/5776-05.jpg",
+      "quantity": 1,
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "VCC,GND,DATA"
+          }
+        ],
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B0CPHQC9SF?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$9.99",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005008472752426.html?pdp_npi=6%40dis%21USD%212.37%212.37%21%21%212.37%212.37%21%402140da8b17795362382044483e1096%2112000045297836049%21affd%21%21%21%211%210%21",
+            "price": "$2.37",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B0D9W5CMHS?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$8.99",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.adafruit.com/product/5776",
+            "price": "$5.95",
+            "vendor": "Adafruit"
+          }
+        ],
+        "documentationUrls": [
+          {
+            "url": "https://www.adafruit.com/product/5776",
+            "title": "Product Page (Adafruit)"
+          }
+        ]
+      },
+      "dimensions": "15x25x8mm",
+      "description": "1-Wire digital sensor for ambient temperature and humidity measurements.",
+      "productName": "DHT22 Temperature & Humidity Sensor",
+      "purchaseUrl": "https://www.adafruit.com/product/385",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0Jxw15LUlF8QNx11VN26OaU0avc7gStKAXCxERgIkrkXFEWF8c5xdViBEtxbr33TWfrBFCTY1D4lg3cOC208uOMHf5s3ymcNYr4eirgi4ed8lZfropGBrtc4LyrnhBgs1skdGKJqaDFMEB6AMMwyhEhMJhO4mR69Zh9cv8aiS2fHAxTdm5haPAsSMrfobbBDPaoSHh7mnhOBPBaxCpv1087zYwWIm2Px0UhsOtwJe5MOh9Ewfqf4nPXKpLQnfyEASssSoLNzjaxQBUSqdZWXEconI29ikYWQpIaQ0ZEROMu4hmmsikPzBraMWtMPC9uJrZXT6AMyoCIH4LDHJMhzoV6jvZFVviYeSBZCLajvEUqeyf3FxQDSb76iSGsbAPEr9JMl5jFV3m5G2kLG5AB6AdK01ziNvENQpscvYLSG2WmTtnWEQQxJPzDpeYUoYcFwbP63nZO2Ew4QLczqkCDlL7OYujlx3IvKpGxAhAUf3wG418vnAQ8hvFIGoc0NjRQLSACnNN5F8FiBudIsCw2ebYp1spPLsgOrbXm1k7TUXwr20v9Hdluk2LHSaWOEL5nOAJAipHX4F1dIxgLRILOhkDt9ArQbyyajuiVFjKzoXpJCoMTrnwbsC1EF3HmxxfTplcD5AMbHA4qcHWZrrl77fvX9ur",
+      "estimatedCost": 9,
+      "amazonUrl": "https://www.amazon.com/dp/B0CPHQC9SF?tag=blueprintam-20&linkCode=osi&th=1&psc=1"
+    },
+    {
+      "id": "system_power_supply",
+      "name": "Main DC Power",
+      "pins": [
+        "L",
+        "N",
+        "G",
+        "+V",
+        "+V",
+        "-V",
+        "-V"
+      ],
+      "type": "power",
+      "partId": "a9787116-ffa2-4c49-9a7b-a5739127fcad",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Mean+Well+LRS-100-12+%2812V+8.5A%29&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://m.media-amazon.com/images/I/517l52vtMAL._SL500_.jpg",
+      "quantity": 1,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B019GYOMN6?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$19.99",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005008080688461.html?pdp_npi=6%40dis%21USD%2142.29%2126.44%21%21%21286.15%21178.89%21%402141149b17796069166863647e0fa7%2112000043590279010%21affd%21%21%21%211%210%21",
+            "price": "$26.44",
+            "vendor": "AliExpress"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B019GYOMN6?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "129x97x30mm",
+      "description": "Converts grid AC power to 12V DC for system operation and battery charging.",
+      "productName": "Mean Well LRS-100-12 (12V 8.5A)",
+      "purchaseUrl": "https://www.digikey.com/en/products/detail/mean-well-usa-inc/LRS-100-12/5722733",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxI4uS3RWYWGOokkZv773nBVNulCGQ55P1jZkB0P9tAb5bfSyWCcfoB1bJjelyhP49kgyGFMhKoKkd50vA7EyxlhmuXH8Ai5NH8eCaqO3bxqKRbe49iDMKT3pwe0lRcdnHeFz0yrx4Yg4CIiN9kYcShjiT3GoPnkg8y2JxTIbP9J6YWtwC3bDnGRGaWiXR9NRFdFIlxtOHLazC4uYF1otUAbVaFrq56MYQWMOubaiBT0XSlPaDqLfyDpZWz0eV3vRK6rP3JAqb8Hp2kDxUX16ok8Io7gH0z6gp3resFljzIJwtkfJzG70jzqcynQDj2ORqHHYCqZWVEpWJMV6w8QFQQarAIglyuuOxH8pmZN8Ul0HSRZNPUDS9cxTouClyBZ8Onl3jNVjeSJekQ7qT8kWeRqwhrE2iBHO76ctYIIsnfauQRAYofyD4cIh1pvv540ocSj0Nmi96UZoAQO2P68S5Aw8HPMDZZlZFx3gyVulmPUuyGxdkjkhIDAnDUJuZ1r2J0Sz4z9UJhwB8hHLwnE5Ack923yzxD1KSS5z7KYHFD4cXax9i2swhwS97TQT9VcRyExjGS6MLHPku3FYD8xjsPmoXCgMn5tBf17nCaOmmdRXR2pXjFYtWiPB0tyFdTpfCagC7H0ktC0FWZPZbWGllUEf",
+      "estimatedCost": 22
+    },
+    {
+      "id": "batch_status_display",
+      "name": "Production Interface",
+      "pins": [
+        "DSI Ribbon",
+        "5V",
+        "GND"
+      ],
+      "type": "display",
+      "partId": "ab0346be-f751-4a5d-be58-3d417ac1c22f",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=7+inch+Raspberry+Pi+Touchscreen+Display&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://cdn-shop.adafruit.com/640x480/2718-07.jpg",
+      "quantity": 1,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B0D3QB7X4Z?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$38.99",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005007805675272.html?pdp_npi=6%40dis%21USD%2151.97%2125.98%21%21%21351.40%21175.70%21%4021013cc617794172122927235e0eb1%2112000042262178574%21affd%21%21%21%211%210%21",
+            "price": "$25.98",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.adafruit.com/product/2718",
+            "price": "$79.95",
+            "vendor": "Adafruit"
+          }
+        ],
+        "documentationUrls": [
+          {
+            "url": "https://www.adafruit.com/product/2718",
+            "title": "Product Page (Adafruit)"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0D3QB7X4Z?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "194x110x20mm",
+      "description": "Tela sensível ao toque para interface gráfica do usuário, exibição de status e telemetria.",
+      "productName": "7 inch Raspberry Pi Touchscreen Display",
+      "purchaseUrl": "https://www.adafruit.com/product/2718",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxxBPsOFiyNhXs9MiBeSKTXJFOKNG29fuVhu9k5SdJiivWwGlFVwfnFrismTs7zKmkBIpveXppKH2kg9gVCf2dM9nPl1fvBWbLL29RUaJzV3fKTSM8L64dNMWySvaUOUKB7K0iGBamko7vcSIgLIHTFW9UpinkNyIE7v57eVrhtNJ8q6GFhU5H4W8N9PmGTsw1wW3s7uts2VR0kTDlKC5uJY9tl7eHazyfRkXokZTFfD6BPytmeJHitkJZb4gteM20zWkkzpYaylCHCSfUGQ9wPW4x9hqmDbSWSLvsxesS9CAaaw1mmtzAhhlI2BRQUL2xv0EApVA8HfPpWSHRPMCpnV1YPGwQfMT8PU2Rr1GTzmyHfdpi8PLftUGs43Olb7Ebnzce6DFi6pmNbID0LSPxokyInBG2cuLi5HcSsRq7g1nLhbuyHMGVKQt4TvpkImehmo71PtgVMy382sp0dBQZapcJfs1QFNWrBIhZGyjBLq0XAXXJK3vysri1BOL3rqJJI2NEJWORpSwogodmCdFSCd9ZAQd5EpVtEDdY3eVep0mypt6MNjseB9YK4u0vXj8wy2Zabijfhu3eE3OTZhicVSx2CIjrurD1becQfgXHBUrq9q8R8S2S9He5x1VCJQABJpeiEj9fjbMLGW7cZS8N50X",
+      "estimatedCost": 65
+    },
+    {
+      "id": "moisture_probe",
+      "name": "Mix Moisture Meter",
+      "pins": [
+        "VCC",
+        "GND",
+        "AUO"
+      ],
+      "type": "sensor",
+      "partId": "7f3ef174-ee62-4cbc-b02b-38d8ba58f3de",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Capacitive+Soil+Moisture+Sensor+v1.2&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "imageUrl": "https://cdn-shop.adafruit.com/640x480/4026-01.jpg",
+      "quantity": 1,
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "VCC,GND,AOUT"
+          }
+        ],
+        "sourcing": [
+          {
+            "url": "https://www.aliexpress.com/item/1005008647246427.html?pdp_npi=6%40dis%21USD%2110.47%215.24%21%21%2170.95%2135.47%21%402151fca717793263661924583e0ed8%2112000046083780220%21affd%21%21%21%211%210%21",
+            "price": "$5.24",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B07SYBSHGX?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$12.99",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.adafruit.com/product/4026",
+            "price": "$7.5",
+            "vendor": "Adafruit"
+          }
+        ],
+        "documentationUrls": [
+          {
+            "url": "https://www.adafruit.com/product/4026",
+            "title": "Product Page (Adafruit)"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B07SYBSHGX?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "98x23x5mm",
+      "description": "Measures soil moisture content using capacitance, reducing corrosion issues compared to resistive sensors.",
+      "productName": "Capacitive Soil Moisture Sensor v1.2",
+      "purchaseUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxHIvxp8xlDZ3yQpC3m2j2ZyXpVDK2m0yX9ckpPG581KTbrO1jLdV2T91LjO8Llr36hhmeMI56Qhytv31w0vjqR5y1X96FlICJVdi9nrRk68RH3A5zW6areWieqVxgl7AVf7h8k5wkBuJhP2sgUx6eafRosjLB4WFA7L00AkXuki4wYjhpiLocshsLVwjqrfv7CpOtrcb52jIuPPLNbe1nVKGA9s2L0XlKQpfzRGNxwxR4XG2RoH4vjMDdal8Sx3yXQV2DNbF7W2EZLz5TFw653slTS7YDjCKPcqgOVRctkZdLfR6Hvcox0oZ2GM4Hec203rrWwqYGrb7HQeGzrtOJIVLeNIdpzqIX9nCTTOBWj0Qx5MqzAPPKFEdU6BO6w0gBAuY4Nq8v99eTsIfd3hC6F6oVl7vxfciaT0r67hLSKBLPznmwPrrKmQL4ppIIoC5XJimcYI82ej735H9iQb8pAug076b2P2aNddz5cZCgISMkAIzEdeCfqUvH6ghHTELPm5468SV1sTsr58FsI97JbUm1ZYTvESmBR0URKpf6m6xvT75ZBWY5d1qLeqgrMmxxd6WOG1fNqlCUMp7tW1Joo3rAGKsPDNZwa33TBg6Tbx0RIR07Ll9jtfaPoSWEyTmlGBFSjTfIlAvxP5WIrkZyKFp",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxHIvxp8xlDZ3yQpC3m2j2ZyXpVDK2m0yX9ckpPG581KTbrO1jLdV2T91LjO8Llr36hhmeMI56Qhytv31w0vjqR5y1X96FlICJVdi9nrRk68RH3A5zW6areWieqVxgl7AVf7h8k5wkBuJhP2sgUx6eafRosjLB4WFA7L00AkXuki4wYjhpiLocshsLVwjqrfv7CpOtrcb52jIuPPLNbe1nVKGA9s2L0XlKQpfzRGNxwxR4XG2RoH4vjMDdal8Sx3yXQV2DNbF7W2EZLz5TFw653slTS7YDjCKPcqgOVRctkZdLfR6Hvcox0oZ2GM4Hec203rrWwqYGrb7HQeGzrtOJIVLeNIdpzqIX9nCTTOBWj0Qx5MqzAPPKFEdU6BO6w0gBAuY4Nq8v99eTsIfd3hC6F6oVl7vxfciaT0r67hLSKBLPznmwPrrKmQL4ppIIoC5XJimcYI82ej735H9iQb8pAug076b2P2aNddz5cZCgISMkAIzEdeCfqUvH6ghHTELPm5468SV1sTsr58FsI97JbUm1ZYTvESmBR0URKpf6m6xvT75ZBWY5d1qLeqgrMmxxd6WOG1fNqlCUMp7tW1Joo3rAGKsPDNZwa33TBg6Tbx0RIR07Ll9jtfaPoSWEyTmlGBFSjTfIlAvxP5WIrkZyKFp",
+      "estimatedCost": 6
+    },
+    {
+      "id": "block_mold_cavity",
+      "name": "Standard Brick Mold",
+      "type": "structural",
+      "partId": "f1839fde-0cda-4057-b866-d2a9cc0bb970",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Custom+Tapered+HDPE+Brick+Mold&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "mechanical",
+      "material": "HDPE",
+      "quantity": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0CVFHXZR9?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "203x102x57mm",
+      "description": "High-density polyethylene mold with 1.5-degree taper for easy demolding of stone blocks.",
+      "productName": "Custom Tapered HDPE Brick Mold",
+      "purchaseUrl": "https://www.homedepot.com/s/HDPE+sheet",
+      "aliexpressUrl": "https://s.click.aliexpress.com/e/_c40Qd3WZ",
+      "estimatedCost": 35
+    },
+    {
+      "id": "vibration_table_top",
+      "name": "Vibration Compaction Table",
+      "type": "mechanism",
+      "partId": "8dbf11bb-637a-4612-927e-1a52bacc4831",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Industrial+Concrete+Vibration+Table&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "electrical",
+      "material": "Steel/Rubber",
+      "quantity": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0DNWS64LG?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "300x300x150mm",
+      "description": "Steel plate surface for removing air bubbles from the wet phase mix prior to compression.",
+      "productName": "Industrial Concrete Vibration Table",
+      "purchaseUrl": "https://www.amazon.com/s?k=concrete+vibration+table",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxGvXFjvE6vc8qMJZiX2mx28ulfti6ez6jAudZq3hPZeilxqnArvcLLvRbaWGqDzpvjsfk4ghDZU4FpuRj7B0kksspUk38n2STSpt7PlSWY3gD081jNbPwnIOCOqbre4Wf9IjAn7cGlxMsNb1rwRqgZQkMjVXylQBUo0w0Lcfvki9ZI64rMK3Iy0RHBY4D1kwDg2AROpkFoeXEc6aNZ4e6PEN8DN7NJ9IjQMthUs3rdYBl7x6CZD6y2IiyC4wzsEGkuZwAiqtNdVlCbVSQF221QSwou3GvOXXN6ojemdnFah3h78AK1PPYFFILahRPRvilTKRjmKZrablpgeiVBHHQtEo2srWh3wDyiH3M4b6Iz4eJrZRfvh570RGIVqdvNlF5Rt405gLyBalMF0VwC9d1LPPNEPg1lzWA471p7uxQ2LtL0MXOfsiIcWR9ZyVOKJ6qKumF6BO2j7RGN8QzceBBYL8aUHk86mUNTr5PrphhGUJDD3DFGtXXv3oFsr2UA2nn0kzNOrNCmr8pZ4mIY0qb5hokCSJ0qxdeW7rHGq1Tu1dCzoKES8FwTgP1pvx5g6dafRnAHqshnta0SLG141p71aReAfvoLxTDfmO1rmd3Zm0bvD8jlPoXKCblazbBZXKryW7KkNDCkyEuAP5YxWDn5ej",
+      "estimatedCost": 85,
+      "pins": [
+        "Motor+"
+      ],
+      "imageUrl": "https://m.media-amazon.com/images/I/41LqxlxicnL._SL500_.jpg"
+    },
+    {
+      "id": "mixing_trough",
+      "name": "Phase Fusion Trough",
+      "type": "structural",
+      "partId": "7f016ea4-2fac-4aac-8c0d-d6424331212e",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Heavy+Duty+Mixing+Tub&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "mechanical",
+      "imageUrl": "https://imgs.search.brave.com/-rQ9cmIuYGabpc0bGu4hbTXp5cs09e16pLzRYOoanmo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9kb2l0/YmVzdC5zY2VuZTcu/Y29tL2lzL2ltYWdl/L2RvaXRiZXN0L2l0/ZW1fMjY2MDg2YT9x/bHQ9ODAmZm10PXdl/YnA",
+      "material": "Polypropylene",
+      "quantity": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B011PI7U7G?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "600x400x200mm",
+      "description": "Chemical resistant tub for the staged folding of Nyx and Roman phases.",
+      "productName": "Heavy Duty Mixing Tub",
+      "purchaseUrl": "https://www.homedepot.com/s/mixing+tub",
+      "aliexpressUrl": "https://s.click.aliexpress.com/e/_c3XqYsmN",
+      "estimatedCost": 15
+    },
+    {
+      "id": "mist_nozzle_array",
+      "name": "Phosphate Mist Nozzle",
+      "type": "mechanism",
+      "partId": "65067486-ea80-436d-835c-925d552f924c",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Fine+Atomizing+Mist+Nozzle&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "mechanical",
+      "material": "Brass",
+      "quantity": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B07W4WFR7S?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "mountsFor": "mist_solenoid_valve",
+      "dimensions": "25x25x40mm",
+      "description": "Precision nozzles for the acid micro-etch and phosphate locking spray sequence.",
+      "productName": "Fine Atomizing Mist Nozzle",
+      "purchaseUrl": "https://www.amazon.com/s?k=atomizing+mist+nozzle",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3xpjK0z5F4tXx7la8qLVQd4zJbXyg9dArSVEbXlWikJzFm9L1rhYlmCCGdbxQJIo5wUqpBvHP0CHXTtwXM7h0qpqa55MbT1yW8FkmRAdP3Ac0awpkB3OqBequbths4p7PQoOuED2Rux4izGPgakygV14klXEQm2ijs996aWXSGCZBXUM4oH8GTmqIfYVUl8Muc12Saw89cPdwLyRh5xQyCKDgxJkW8IGJHhVsKyWJhpnw3jU7Hz38IyaYXxfvEfLWWgocGiXZt1Z5ZGV4vXMBPR0fs6IW6VknNo64w623Bd4iQMnWAHpDGr20Is0WuE3Dj9ZrXTkC9BnMOyt5keSLhWxgM6ZXClf0Gb85Rqz6d4qfwum7CVj8FNKIy2p4zFL9RQ9eWJmdbuf5p6p9AWHk2YB1jPR7gAMgQr3D3VeE7PpEyGnnFD3BMi9FkogsaxP6sT7pHlLjn0gPslAiKfUJbwqoH2fVri3xqiBIkKOE4SwWEEoSIP5J2b01V51TCSs8y7bC0yWOejE9yPP6oH5QOCbPQyXRSckvhQubJLaYiqK9s3qs1B5QJiGZDxjrTpMvUPUu0P9F69oyRRBVIbprxnk9jUhORilA6dWcr08AQM3u7jZBgJjYopSsSMpesEpI6tSt8hNw5hMHbao4806LhsM1dtV1xQHRYVqenQYnsHTYMFz4uKiSP",
+      "estimatedCost": 8
+    },
+    {
+      "id": "controller_enclosure",
+      "name": "Main Logic Housing",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "PETG",
+      "quantity": 1,
+      "mountsFor": "main_process_controller",
+      "dimensions": "120x90x40mm",
+      "description": "Vented enclosure for the Raspberry Pi process controller and batch monitoring electronics.",
+      "purchaseUrl": "https://www.amazon.com/s?k=petg+filament",
+      "estimatedCost": 5.5,
+      "printSettings": "30% infill, 0.2mm layer, supports enabled"
+    },
+    {
+      "id": "curing_rack_frame",
+      "name": "Environmental Curing Rack",
+      "type": "structural",
+      "partId": "4c2b1461-249f-4be7-9303-a14c558768ee",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Aluminum+T-Slot+Extrusion+2020&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "mechanical",
+      "imageUrl": "https://m.media-amazon.com/images/I/51Na-bNGEnL._SL500_.jpg",
+      "material": "Aluminum",
+      "quantity": 8,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B09KZR37KG?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$74.98",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005007342221792.html?pdp_npi=6%40dis%21USD%218.58%214.86%21%21%2157.94%2132.83%21%402151fd2c17797657904543803e0ff6%2112000040344397854%21affd%21%21%21%211%210%21",
+            "price": "$4.86",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B0CNKSJYB7?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$75.99",
+            "vendor": "Amazon"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B09KZR37KG?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "1000x20x20mm",
+      "description": "Modular frame for holding bricks during the 28-day controlled hydration and carbonation cycle.",
+      "productName": "Aluminum T-Slot Extrusion 2020",
+      "purchaseUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxRqFVjHhN7BMa8V4600PsYXXFaO58iUrUpszTZvwONHt2Vv9OY6dMIZNOoSso6r0N9iYIQiKxAobhiYArMzUto21vOJjIa85zlZeEKGEreHzOVDyPVLIbQLcwH1BiijViCrsGBWEkITFR7I36kKQxANRmHqkX0MZuxeV67v4Gw80r98aO6iyqQxiqAHaVDlkOTcqg55PLkndge3uxsN864qIVQfZFoCuTZ1S4NG67YatdOZyTMyCX39h0TitQUg5k2PwuZEAAL0L6NpAeNNYImnoPo2G29j7jaZ3BdkCAslIC5mwU3LWz7IYSbP7Pps8kHACw3R2OzbMa5SdpfXZIJyDdQw50iZsRlNKaMVvScbHjVVhWoj40UOzUCHdAR4pMr2YhEB1JtVVQNWTGS7rH0nuM6UgDzj3RABrPTX77eA973WDnilBxaoDEZz9sNLE6VW8mypfibxnet59iTrtHApUIO1SNXijCakJtGe2nTMdIYy65pOmkXLtxksh3OmhXXjHAP7XueMVyc1BanuFXFt8KOQEGqUoXuYzbn7QW3Ije2THq7gU4enUwgHP2ukMQiwNnPKpeBvVOMVZVnmDz8WCuzunSiyuVgvi9XuQ4vVReKEAgX8l5aKMbLHTvzx2lYmaKVnYAjY0x5VQt6omh79Z",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxRqFVjHhN7BMa8V4600PsYXXFaO58iUrUpszTZvwONHt2Vv9OY6dMIZNOoSso6r0N9iYIQiKxAobhiYArMzUto21vOJjIa85zlZeEKGEreHzOVDyPVLIbQLcwH1BiijViCrsGBWEkITFR7I36kKQxANRmHqkX0MZuxeV67v4Gw80r98aO6iyqQxiqAHaVDlkOTcqg55PLkndge3uxsN864qIVQfZFoCuTZ1S4NG67YatdOZyTMyCX39h0TitQUg5k2PwuZEAAL0L6NpAeNNYImnoPo2G29j7jaZ3BdkCAslIC5mwU3LWz7IYSbP7Pps8kHACw3R2OzbMa5SdpfXZIJyDdQw50iZsRlNKaMVvScbHjVVhWoj40UOzUCHdAR4pMr2YhEB1JtVVQNWTGS7rH0nuM6UgDzj3RABrPTX77eA973WDnilBxaoDEZz9sNLE6VW8mypfibxnet59iTrtHApUIO1SNXijCakJtGe2nTMdIYy65pOmkXLtxksh3OmhXXjHAP7XueMVyc1BanuFXFt8KOQEGqUoXuYzbn7QW3Ije2THq7gU4enUwgHP2ukMQiwNnPKpeBvVOMVZVnmDz8WCuzunSiyuVgvi9XuQ4vVReKEAgX8l5aKMbLHTvzx2lYmaKVnYAjY0x5VQt6omh79Z",
+      "estimatedCost": 12
+    },
+    {
+      "id": "sensor_shield_mount",
+      "name": "Cure Chamber Sensor Housing",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "PETG",
+      "quantity": 1,
+      "mountsFor": "curing_temp_humidity",
+      "dimensions": "50x50x30mm",
+      "description": "Vented bracket for the temperature and humidity sensors within the curing zone.",
+      "purchaseUrl": "https://www.amazon.com/s?k=petg+filament",
+      "estimatedCost": 2.15,
+      "printSettings": "20% infill, 0.2mm layer"
+    },
+    {
+      "id": "display_bezel",
+      "name": "Batch Status Interface Panel",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "PLA",
+      "quantity": 1,
+      "mountsFor": "batch_status_display",
+      "dimensions": "150x100x15mm",
+      "description": "Front-facing bezel for the production status display and manual overrides.",
+      "purchaseUrl": "https://www.amazon.com/s?k=pla+filament",
+      "estimatedCost": 3.4,
+      "printSettings": "15% infill, 0.2mm layer"
+    },
+    {
+      "id": "m3_mounting_screws",
+      "name": "Enclosure Fasteners",
+      "type": "misc",
+      "partId": "136bcfef-bedb-4efc-a4c1-efbd14c09424",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=M3x12mm+Hex+Socket+Cap+Screws&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "mechanical",
+      "imageUrl": "https://m.media-amazon.com/images/I/41-3Zmkt33L._SL500_.jpg",
+      "material": "Stainless Steel",
+      "quantity": 50,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.aliexpress.com/w/wholesale-m3x12mm-hex-socket-cap-screws.html",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B0GHN8ZWST?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$7.27",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B0F62YBTC6?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$4.14",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B07CNFTK99?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$6.96",
+            "vendor": "Amazon"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0GHN8ZWST?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "M3x12mm",
+      "description": "Standard stainless steel fasteners for mounting PCBs and 3D printed components.",
+      "productName": "M3x12mm Hex Socket Cap Screws",
+      "purchaseUrl": "https://www.amazon.com/dp/B0F62YBTC6?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "aliexpressUrl": "https://s.click.aliexpress.com/e/_c4qgYQih",
+      "estimatedCost": 0.08
+    },
+    {
+      "id": "brass_standoffs",
+      "name": "PCB Standoffs",
+      "type": "misc",
+      "partId": "41cf1273-937a-4c75-9b38-cf7afcec84d5",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=M3+Brass+Hex+Standoff+Kit&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "mechanical",
+      "imageUrl": "https://m.media-amazon.com/images/I/51TtNpHtyJL._SL500_.jpg",
+      "material": "Brass",
+      "quantity": 20,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.aliexpress.com/item/1005007498157463.html?pdp_npi=6%40dis%21USD%216.61%216.42%21%21%2144.66%2143.37%21%402151fd2c17794004056377016e0fd5%2112000041033293083%21affd%21%21%21%211%210%21",
+            "price": "$6.42",
+            "vendor": "AliExpress"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B0G3SSFCL9?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$13.99",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.amazon.com/dp/B0FN72B33K?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$17.99",
+            "vendor": "Amazon"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0G3SSFCL9?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+      "dimensions": "M3x10mm",
+      "description": "Spacers for mounting control electronics within the primary enclosure.",
+      "productName": "M3 Brass Hex Standoff Kit",
+      "purchaseUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxR29ENl2ubbx79YZg8K92CKGuGotb3zGDHkz1oz3cg8WPWtzfaHgWeauRYjQhskaPnwqWKWw9o1MCiV7kOiWFBU42h1sNNxkyeTILSeSzQOsjMFUDONShoicl22532L7tM8NEpyR6AeMvMbq14WjR37N1f9Syf3hYSkB79q5digLfJyUD8pQAbyawBn6YM05u9s3cAugxficDCLYHDGbhX4UkpAzbe142KxeoRG14021DsWddD925OHrnlHz0I8VTmjSbB1KjApB9xIxpiXukIu8vPgCIgpdStVfpfiAcE3GfPVTiDGtU3wBn0ZU4689FWXAGFzIpiJI7mepWb4J4MokmLzWuyzdKeUKfFpok6CGoCfo82K7gs8S9WY6XXvmczONk5z87amOwsO7G4u0t7HyxNziBvN3pKmgTrvwbX48i8SZgSpW1tB9JUIgkacB6ECU7R9q5YRSyGHycpwkMROTwWFlr1FMVpdUKyThl1NIFgJwYmn1rYNprNJKf9hBU6k5wB00UlD0xGkBHG3qgZ8Zi2boy74mvHu22D5V2pb1SJ8qPsguy34toHyBYjFg4kv0fbzwFtLzidhtsHV1m7mJxFcEpSrcJY8JOIR8jVUcjiaBezdMmANoPswdy9TY0CEBiVpmg3gbdtFzF3XuUyDH",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxR29ENl2ubbx79YZg8K92CKGuGotb3zGDHkz1oz3cg8WPWtzfaHgWeauRYjQhskaPnwqWKWw9o1MCiV7kOiWFBU42h1sNNxkyeTILSeSzQOsjMFUDONShoicl22532L7tM8NEpyR6AeMvMbq14WjR37N1f9Syf3hYSkB79q5digLfJyUD8pQAbyawBn6YM05u9s3cAugxficDCLYHDGbhX4UkpAzbe142KxeoRG14021DsWddD925OHrnlHz0I8VTmjSbB1KjApB9xIxpiXukIu8vPgCIgpdStVfpfiAcE3GfPVTiDGtU3wBn0ZU4689FWXAGFzIpiJI7mepWb4J4MokmLzWuyzdKeUKfFpok6CGoCfo82K7gs8S9WY6XXvmczONk5z87amOwsO7G4u0t7HyxNziBvN3pKmgTrvwbX48i8SZgSpW1tB9JUIgkacB6ECU7R9q5YRSyGHycpwkMROTwWFlr1FMVpdUKyThl1NIFgJwYmn1rYNprNJKf9hBU6k5wB00UlD0xGkBHG3qgZ8Zi2boy74mvHu22D5V2pb1SJ8qPsguy34toHyBYjFg4kv0fbzwFtLzidhtsHV1m7mJxFcEpSrcJY8JOIR8jVUcjiaBezdMmANoPswdy9TY0CEBiVpmg3gbdtFzF3XuUyDH",
+      "estimatedCost": 0.15
+    },
+    {
+      "id": "t_slot_nuts",
+      "name": "Rack Assembly Nuts",
+      "type": "misc",
+      "partId": "b0f4af72-dee6-4fda-80dc-92daaa1b834e",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=M5+T-Slot+Nuts+for+2020+Profile&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "category": "mechanical",
+      "imageUrl": "https://m.media-amazon.com/images/I/51KbIZYj22L._SL500_.jpg",
+      "material": "Zinc Plated Steel",
+      "quantity": 40,
+      "research": {
+        "sourcing": [
+          {
+            "url": "https://www.amazon.com/dp/B0BK75LJNF?tag=blueprintam-20&linkCode=osi&th=1&psc=1",
+            "price": "$6.99",
+            "vendor": "Amazon"
+          },
+          {
+            "url": "https://www.aliexpress.com/item/1005007342221792.html?pdp_npi=6%40dis%21USD%218.56%214.85%21%21%2157.94%2132.83%21%40212a7b8d17796142254835663e11a5%2112000040344397854%21affd%21%21%21%211%210%21",
+            "price": "$4.85",
+            "vendor": "AliExpress"
+          }
+        ]
+      },
+      "dimensions": "10x6x4mm",
+      "description": "Hammer head nuts for structural assembly of the curing rack frame.",
+      "productName": "M5 T-Slot Nuts for 2020 Profile",
+      "purchaseUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxRqFVjHhN7BMa8V4600PsYXXFaO58iUrUpszTZvwONHt2Vv9OY6dMIZNOoSso6r0N9iYIQiKxAobhiYArMzUto21vOJjIa85zlZeEKGEreHzOVDyPVLIbQLcwH1BiijViCrsGBWEkITFR7I36kKQxANRmHqkX0MZuxeV67v4Gw80r98aO6iyqQxiqAHaVDlkOTcqg55PLkDBwPN9UaA8YecXzrwasvpHZ06Z3QsmcI2yLpi4d5G2iFH5PSG1y0JcbbvULSRoQMIaLAWghocobUlV8ndWukOH1gufa9rfz4u3k8GaF9oGiRbS054ecvnviWZCWcn10hBSVIYzf7cZ3owOPcJl7m2YTWFpYgUpB7GTZx1Qt6G5r4HuVSS7Penr2rR81ocotHGoEWnkb0eBXi6pwMSufY7l90MOKn1nbEJfyBUvyzJAxVVlgfP6qTPKQKI2fkWso9YpPqeTUCk6ndsCUP1aktOO6VlevDDldPU7joOMbQhdqDl3IEqqicE3KFkknU0ajXK7Ib052HBeGnXlioW67mR9Hh3hVlDyQgUoLesqDrIIP7YwXIW7ZhOX7FDVyOvVvDUMyxieoM56tWHhztGlYLDwfB4UAcqW94WhkVkztbIBxUtEpl72SWMtHVcsKZFqMVE39sEgRbZ7WmIX",
+      "aliexpressUrl": "https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXM9vQ86gzlqceNPO5w3vwXm4VrBF3x2lAMEl06wgNdTSMiT7cNG4HIdW0JxRqFVjHhN7BMa8V4600PsYXXFaO58iUrUpszTZvwONHt2Vv9OY6dMIZNOoSso6r0N9iYIQiKxAobhiYArMzUto21vOJjIa85zlZeEKGEreHzOVDyPVLIbQLcwH1BiijViCrsGBWEkITFR7I36kKQxANRmHqkX0MZuxeV67v4Gw80r98aO6iyqQxiqAHaVDlkOTcqg55PLkDBwPN9UaA8YecXzrwasvpHZ06Z3QsmcI2yLpi4d5G2iFH5PSG1y0JcbbvULSRoQMIaLAWghocobUlV8ndWukOH1gufa9rfz4u3k8GaF9oGiRbS054ecvnviWZCWcn10hBSVIYzf7cZ3owOPcJl7m2YTWFpYgUpB7GTZx1Qt6G5r4HuVSS7Penr2rR81ocotHGoEWnkb0eBXi6pwMSufY7l90MOKn1nbEJfyBUvyzJAxVVlgfP6qTPKQKI2fkWso9YpPqeTUCk6ndsCUP1aktOO6VlevDDldPU7joOMbQhdqDl3IEqqicE3KFkknU0ajXK7Ib052HBeGnXlioW67mR9Hh3hVlDyQgUoLesqDrIIP7YwXIW7ZhOX7FDVyOvVvDUMyxieoM56tWHhztGlYLDwfB4UAcqW94WhkVkztbIBxUtEpl72SWMtHVcsKZFqMVE39sEgRbZ7WmIX",
+      "estimatedCost": 0.12,
+      "amazonUrl": "https://www.amazon.com/dp/B0BK75LJNF?tag=blueprintam-20&linkCode=osi&th=1&psc=1"
+    },
+    {
+      "id": "load_cell_amplifier_mount",
+      "name": "Weight/Force ADC Mount",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "PETG",
+      "quantity": 1,
+      "mountsFor": "load_cell_amplifier",
+      "dimensions": "50x40x12mm",
+      "description": "Adapter plate for the Weight/Force ADC that bolts to the main chassis with M3 hardware. Includes wire-routing channels.",
+      "purchaseUrl": "",
+      "estimatedCost": 2,
+      "printSettings": "30% infill, 0.2mm layer, 4 perimeters"
+    },
+    {
+      "id": "moisture_probe_mount",
+      "name": "Mix Moisture Meter Mount",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "material": "PETG",
+      "quantity": 1,
+      "mountsFor": "moisture_probe",
+      "dimensions": "30x30x15mm",
+      "description": "Form-fitting cradle for the Mix Moisture Meter that holds the sensing surface in its rated orientation. Snap-fit retention so it can be removed for calibration without tools.",
+      "purchaseUrl": "",
+      "estimatedCost": 2,
+      "printSettings": "30% infill, 0.2mm layer, 4 perimeters"
+    },
+    {
+      "id": "vibration_ssr",
+      "name": "Vibration Modulation SSR",
+      "productName": "DC-DC Solid State Relay 40A",
+      "category": "electrical",
+      "type": "module",
+      "quantity": 1,
+      "estimatedCost": 12,
+      "purchaseUrl": "https://www.amazon.com/dp/B079BBSK9D",
+      "description": "Allows high-frequency PWM switching of the vibration table to modulate mix shear rate.",
+      "pins": [
+        "Input+",
+        "Input-",
+        "Output+",
+        "Output-"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=DC-DC+Solid+State+Relay+40A&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://m.media-amazon.com/images/I/512J78UXyHL._SL500_.jpg"
+    },
+    {
+      "id": "ssr_mount",
+      "name": "SSR DIN Rail Mount",
+      "productName": "Custom 3D Printed SSR Bracket",
+      "category": "mechanical",
+      "type": "3d_printed",
+      "quantity": 1,
+      "estimatedCost": 3,
+      "purchaseUrl": "",
+      "description": "Heat-resistant mount for the solid state relay within the enclosure."
+    },
+    {
+      "id": "rotary_indexer_base",
+      "name": "Rotary Indexing Table",
+      "productName": "Heavy Duty Rotary Stage 300mm",
+      "category": "mechanical",
+      "type": "mechanism",
+      "quantity": 1,
+      "estimatedCost": 450,
+      "purchaseUrl": "https://www.industrial-index.com",
+      "description": "Large diameter rotary table for cycling multiple molds through press and ejection stations.",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Heavy+Duty+Rotary+Stage+300mm&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1"
+    },
+    {
+      "id": "indexing_stepper_motor",
+      "name": "Rotary Drive Motor",
+      "productName": "NEMA 34 Stepper Motor 12Nm",
+      "category": "electrical",
+      "type": "actuator",
+      "quantity": 1,
+      "estimatedCost": 85,
+      "purchaseUrl": "https://www.omc-stepperonline.com/nema-34-stepper-motor",
+      "description": "High torque motor to drive the rotary indexing table for multi-mold positioning.",
+      "pins": [
+        "A-",
+        "A-",
+        "B-",
+        "B-"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=NEMA+34+Stepper+Motor+12Nm&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://m.media-amazon.com/images/I/41W+GDuIOjL._SL500_.jpg"
+    },
+    {
+      "id": "stepper_driver_high_volt",
+      "name": "Industrial Stepper Driver",
+      "productName": "DM860T Stepper Driver",
+      "category": "electrical",
+      "type": "module",
+      "quantity": 1,
+      "estimatedCost": 45,
+      "purchaseUrl": "https://www.omc-stepperonline.com/digital-stepper-driver",
+      "description": "High voltage driver for NEMA 34 motor control.",
+      "pins": [
+        "PUL-",
+        "PUL-",
+        "DIR-",
+        "DIR-",
+        "ENA-",
+        "ENA-",
+        "VDC",
+        "GND",
+        "A-",
+        "A-",
+        "B-",
+        "B-"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=DM860T+Stepper+Driver&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://imgs.search.brave.com/Vk5VKZx96oiDz1RQ7Qi2gyukjEo_PdOQe15J4sWyzY4/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly93d3cu/b21jLXN0ZXBwZXJv/bmxpbmUuY29tL2lt/YWdlL2NhY2hlL2Nh/dGFsb2cvY25jLWtp/dC9vcGVuX2xvb3Av/MS1ETTg2MFQtMzRI/UzQ2LTItODB4ODAu/anBn"
+    },
+    {
+      "id": "conveyor_tunnel_frame",
+      "name": "Hydration Tunnel Chassis",
+      "productName": "Aluminum Profile Conveyor Frame 2m",
+      "category": "mechanical",
+      "type": "structural",
+      "quantity": 1,
+      "estimatedCost": 280,
+      "purchaseUrl": "https://www.misumi-ec.com",
+      "description": "Structural frame for the continuous phosphate hydration and mineral locking tunnel.",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Aluminum+Profile+Conveyor+Frame+2m&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1"
+    },
+    {
+      "id": "conveyor_motor",
+      "name": "Tunnel Belt Drive",
+      "productName": "24V DC Geared Motor 60RPM",
+      "category": "electrical",
+      "type": "actuator",
+      "quantity": 1,
+      "estimatedCost": 35,
+      "purchaseUrl": "https://www.amazon.com/dp/B07GRLS7C6",
+      "description": "Drives the conveyor belt through the hydration and ceramic conditioning zone.",
+      "pins": [
+        "Positive",
+        "Negative"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=24V+DC+Geared+Motor+60RPM&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://imgs.search.brave.com/2PyspsFqFszVYgt29xx1A7FxOrpj7o6kf3EFH1RV61I/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/b21jLXN0ZXBwZXJv/bmxpbmUuY29tL2lt/YWdlL2NhY2hlL2Nh/dGFsb2cvaW1hZ2Uv/Y2F0YWxvZy9ibGRj/L2Y1YjYwLTI0Z24t/MzBzLTEtNTAweDUw/MC5qcGc"
+    },
+    {
+      "id": "proximity_index_sensor",
+      "name": "Home Position Sensor",
+      "productName": "LJ12A3-4-Z/BY Inductive Proximity Sensor",
+      "category": "electrical",
+      "type": "sensor",
+      "quantity": 2,
+      "estimatedCost": 8,
+      "purchaseUrl": "https://www.amazon.com/dp/B073W8N578",
+      "description": "Detects mold positioning on the rotary table for press alignment.",
+      "pins": [
+        "VCC",
+        "GND",
+        "Signal"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=LJ12A3-4-Z%2FBY+Inductive+Proximity+Sensor&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://m.media-amazon.com/images/I/41cB1ji9k7L._SL500_.jpg"
+    },
+    {
+      "id": "high_power_24v_supply",
+      "name": "Industrial 24V Supply",
+      "productName": "Mean Well LRS-350-24",
+      "category": "electrical",
+      "type": "power",
+      "quantity": 1,
+      "estimatedCost": 38,
+      "purchaseUrl": "https://www.digikey.com/en/products/detail/mean-well-usa-inc/LRS-350-24/7705031",
+      "description": "High amperage supply for indexing motor and conveyor systems.",
+      "pins": [
+        "L",
+        "N",
+        "G",
+        "V-",
+        "V-",
+        "V-",
+        "V-",
+        "V-",
+        "V-"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Mean+Well+LRS-350-24&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://m.media-amazon.com/images/I/41Esl+MmKYL._SL500_.jpg"
+    },
+    {
+      "id": "high_power_48v_supply",
+      "name": "Secondary Industrial Power",
+      "productName": "Mean Well RSP-500-48",
+      "category": "electrical",
+      "type": "power",
+      "quantity": 1,
+      "estimatedCost": 110,
+      "purchaseUrl": "https://www.digikey.com/en/products/detail/mean-well-usa-inc/RSP-500-48/770468",
+      "description": "48V DC supply for high-speed piston and heavy-duty indexing motors.",
+      "pins": [
+        "L",
+        "N",
+        "G",
+        "+V",
+        "+V",
+        "+V",
+        "+V",
+        "V-",
+        "V-",
+        "V-",
+        "V-"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Mean+Well+RSP-500-48&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://m.media-amazon.com/images/I/41Gstn1oRcL._SL500_.jpg"
+    },
+    {
+      "id": "high_speed_piston",
+      "name": "Direct-Drive Press Piston",
+      "productName": "Industrial High Speed Linear Actuator (48V)",
+      "category": "electrical",
+      "type": "actuator",
+      "quantity": 1,
+      "estimatedCost": 280,
+      "purchaseUrl": "https://www.amazon.com/s?k=high+speed+linear+actuator+48v",
+      "description": "Replaces the slow hydraulic press with a high-speed piston for rapid compaction.",
+      "pins": [
+        "P+",
+        "P-",
+        "Limit_Open",
+        "Limit_Close"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Industrial+High+Speed+Linear+Actuator+%2848V%29&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://m.media-amazon.com/images/I/31NEjzmKQdL._SL500_.jpg"
+    },
+    {
+      "id": "slurry_feeder_motor",
+      "name": "Automated Feed Screw",
+      "productName": "Brushless DC Motor with Gearbox 100W",
+      "category": "electrical",
+      "type": "actuator",
+      "quantity": 1,
+      "estimatedCost": 120,
+      "purchaseUrl": "https://www.amazon.com/s?k=bldc+geared+motor+100w",
+      "description": "Drives the automated slurry feeder to maintain continuous multi-phase matrix delivery.",
+      "pins": [
+        "VCC",
+        "GND",
+        "PWM",
+        "Direction"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Brushless+DC+Motor+with+Gearbox+100W&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://m.media-amazon.com/images/I/31cyzygn+GL._SL500_.jpg"
+    },
+    {
+      "id": "piston_relay_module",
+      "name": "Piston Controller Relay",
+      "productName": "4-Channel 48V DC Relay Module",
+      "category": "electrical",
+      "type": "module",
+      "quantity": 1,
+      "estimatedCost": 15,
+      "purchaseUrl": "https://www.amazon.com/s?k=48v+dc+relay+module",
+      "description": "Controls the high-voltage piston actuation from the 3.3V GPIO.",
+      "pins": [
+        "VCC",
+        "GND",
+        "IN1",
+        "IN2",
+        "COM1",
+        "NO1",
+        "COM2",
+        "NO2"
+      ],
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=4-Channel+48V+DC+Relay+Module&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1",
+      "imageUrl": "https://m.media-amazon.com/images/I/516j4tNCzoL._SL500_.jpg"
+    },
+    {
+      "id": "feed_hopper",
+      "name": "Continuous Slurry Hopper",
+      "productName": "Stainless Steel Feed Funnel",
+      "category": "mechanical",
+      "type": "structural",
+      "quantity": 1,
+      "estimatedCost": 45,
+      "purchaseUrl": "https://www.amazon.com/s?k=stainless+steel+hopper",
+      "description": "Reservoir for the geopolymer slurry prior to automated screw feeding.",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Stainless+Steel+Feed+Funnel&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1"
+    },
+    {
+      "id": "screw_conveyor_housing",
+      "name": "Screw Auger Housing",
+      "productName": "Custom PVC Auger Shell",
+      "category": "mechanical",
+      "type": "mechanism",
+      "quantity": 1,
+      "estimatedCost": 30,
+      "purchaseUrl": "https://www.amazon.com/s?k=auger+conveyor+parts",
+      "description": "Mechanical housing for the slurry delivery screw system.",
+      "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=Custom+PVC+Auger+Shell&_sacat=0&_from=R40&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339153059&customid=blueprint&toolid=10001&mkevt=1"
+    }
+  ],
+  "notes": [
+    "geopolymer composite system",
+    "double-helical road network",
+    "mineral crystal locking",
+    "obsidian black finish",
+    "biomimetic urban framework",
+    "multi-phase matrix architecture",
+    "thermal ceramic conditioning",
+    "permanent playdoh"
+  ],
+  "projectName": "NyxPolymer Production System",
+  "originalPrompt": "Make this geopolymer composite material please  🌑 NyxPolymer — Full Dual-Matrix Stone System (FINAL) AKA permanent playdoh \n\nA staged geopolymer + lime composite with silicate bridging, acid activation, and phosphate locking\n🧠 Core Architecture (What You Built)\nYou are running four interacting systems in sequence:\nGeopolymer network (alkali silicate polymerization)\nLime-pozzolan network (Opus Caementicium)\nAcid micro-seal phase (vinegar)\nPhosphate crystal locking phase (final structural stitching)\n👉 The key is timing, not just ingredients\n⚖️ FULL FORMULA (By Weight %)\n🔷 A. Nyx Geopolymer Phase — 60%\nComponent\n%\nPurpose\nVolcanic Ash (Pozzolan)\n18%\nReactive silica/alumina\nMetakaolin\n8%\nPolymer strength\nWood Ash (fine)\n6%\nAlkali source\nQuartz Powder (fine)\n10%\nHardness + structure\nBasalt Powder\n5%\nMechanical strength\nGraphite Powder\n4%\nConductivity + hydrophobic\nHematite Powder\n4%\nDensity + EM damping\nAesthetic Mineral Blend\n4.5%\nRuby/garnet/lapis/etc (capped)\nOptional Nano Carbon\n0.5%\nCrack resistance\n🏛 B. Roman Phase — 40%\nComponent\n%\nPurpose\nHydrated Lime\n12%\nCarbonation binder\nSharp Quartz Sand\n16%\nStructural aggregate\nCrushed Brick (pozzolanic)\n10%\nStrength + reactivity\nLimestone Powder\n2%\nCompatibility filler\n🧵 C. Fiber Reinforcement\nComponent\n%\nHemp Fiber (micro chopped)\n5%\nBasalt Fiber\n2%\n💧 LIQUID ACTIVATION SYSTEM\nTotal liquid: 26–30% of dry weight\nComponent\n% of liquid\nHot Water (85–95°C)\n70%\nSodium silicate\n20%\nWood Lye Solution\n10%\n⚗️ PHOSPHATE LOCK SOLUTION\nComponent\nRatio\nMono/Dicalcium Phosphate\n5–10%\nDistilled Water\n90–95%\nOptional Vinegar\n1–2%\n🔥 COMPLETE PROCESS (DO NOT CHANGE ORDER)\n🧪 STEP 1 — Geopolymer Phase Prep\nMix all Nyx Phase powders\nAdd liquid slowly\nMix to thick peanut butter consistency\n⏱ Rest: 5–15 minutes\n👉 Begins polymer chain formation\n🏛 STEP 2 — Roman Phase Prep\nMix lime + sand + crushed brick\nAdd minimal water\nTexture = damp packable earth\n🔄 STEP 3 — Fusion Blend (CRITICAL)\nCombine:\n60% Nyx Phase\n40% Roman Phase\nMix lightly only\n❗ Do NOT fully homogenize\n👉 You want micro-domains\n🧵 STEP 4 — Fiber Integration\nFold in:\nHemp fiber\nBasalt fiber\nEven distribution only\n🧱 STEP 5 — PACKING\nPack into mold in layers\nCompress each layer firmly\nTap/vibrate lightly\n👉 This step controls density and strength\n💧 STEP 6 — VINEGAR ACTIVATION PHASE\nTiming:\n2–3 hours after packing\nApplication:\nLight soak (not flooding)\n2–3 passes\n20–30 min apart\n👉 Effects:\nSilica gel formation\nSurface densification\nOpens pore network for next phase\n🧪 STEP 7 — PHOSPHATE LOCK PHASE (CRITICAL)\nTiming:\n12–24 hours after vinegar phase\nApplication:\nLight mist across all surfaces\nEnsure penetration (not pooling)\nRepeat:\n1–2 times over next 24 hrs\n🔬 What Happens:\nCalcium + phosphate → crystalline bonding\nBridges:\ngeopolymer zones\nlime zones\nsilicate gel\n👉 Creates internal mineral stitching\n🌫 STEP 8 — CONTROLLED CURE\nDays 1–3\nCovered\nNo drying\nDays 4–10\nLight mist daily\nDays 10–28\nAir cure\nCarbonation continues\n✨ OPTIONAL SURFACE SEAL\n3 parts beeswax\n1 part carnauba wax\n2 parts pine resin\n2 parts tung oil\nTrace graphite/mica\nApply warm → buff\n🌑 FINAL MATERIAL PROPERTIES\n🧱 Mechanical\nCompressive Strength: 100–150 MPa\nCrack Resistance: Extremely high\nFlex tolerance: High\n💧 Environmental\nWater resistance: Near-zero permeability\nFreeze-thaw: Excellent\nFire resistance: Full mineral (non-combustible)\n⚗️ Chemical\nAcid resistance: High\nSalt resistance: High\nLong-term stability: Excellent\n⏳ Longevity\nRealistic: 200–500+ years\nWith maintenance: potentially longer\n🌈 Visual\nObsidian black base\nCrimson hematite shimmer\nSubtle crystal reflections\nDarkens and improves with age\n📊 SCALING CHART\n🔹 Small Batch — 10 lb (4.5 kg)\nComponent\nAmount\nNyx Phase\n6 lb\nRoman Phase\n4 lb\nFibers\n0.7 lb\nLiquid\n~2.7 lb\n🔹 Medium Batch — 50 lb (22.7 kg)\nComponent\nAmount\nNyx Phase\n30 lb\nRoman Phase\n20 lb\nFibers\n3.5 lb\nLiquid\n~13–15 lb\n🔹 Large Batch — 150 lb (1 cubic ft)\nComponent\nAmount\nNyx Phase\n90 lb\nRoman Phase\n60 lb\nFibers\n10 lb\nLiquid\n~40 lb\n🔹 Full Production — 1 Cubic Yard\nComponent\nAmount\nNyx Phase\n~2400 lb\nRoman Phase\n~1600 lb\nFibers\n~280 lb\nLiquid\n~1100 lb\n⚠️ CRITICAL RULES (NON-NEGOTIABLE)\n❌ Do NOT:\nOvermix phases (kills structure)\nApply vinegar too early\nApply phosphate too early\nFlood surfaces during treatments\n✅ ALWAYS:\nPack tightly\nSequence correctly\nCure slowly\nMist consistently\n💬 Final Truth\nNow this is fully aligned with what you were building:\nNot just a mix…\nbut a sequenced mineral system with staged crystallization\n\n🌑 NyxPolymer — Production & Mold System (With Micro-Etch Phosphate Bonding)\n🧠 What Your Phosphate Step REALLY Does (Clarified)\nYour sequence:\nVinegar → acid micro-etch\nPhosphate → crystal growth inside that etched surface\n👉 Mechanism:\nVinegar lightly dissolves:\nfree lime\nsurface silica\nCreates micro-porosity + reactive sites\nThen:\nPhosphate reacts with calcium → calcium phosphate crystals\nThese grow into the etched pores\n👉 Result:\nA mechanical + chemical lock across surfaces and joints\nThis is why your idea works so well for brick-to-brick bonding\n🧱 MOLD SYSTEM DESIGN (Production Ready)\n🔲 Mold Type: Compression Block Mold\nRecommended Materials:\nHDPE plastic molds (best for release)\nOR sealed hardwood molds\nOR steel molds for mass production\n📐 Standard Brick Size (Suggested)\n8 in × 4 in × 2.25 in\n(203 × 102 × 57 mm)\n🔧 Mold Features (Important)\n1. Slight Taper (1–2°)\nMakes demolding easier\n2. Micro-Texture Interior\nLight sandblasted or textured surface\n👉 This enhances:\nsurface area\nphosphate bonding later\n3. Optional Interlock Design\nAdd shallow:\ngrooves\ndimples\ncross-hatch patterns\n👉 These become phosphate locking channels\n🧩 Advanced Mold (Your Style 😆)\nHex or geometric faces\nKeyed edges (like stone blocks)\n👉 Turns your system into:\nself-aligning + chemically locking masonry\n🏭 PRODUCTION WORKFLOW (STEP-BY-STEP)\n🧪 1. Batch Mixing Station\nYou’ll need:\nDry mix bins (Nyx + Roman separate)\nLiquid activation tank\nMixing trough or paddle mixer\n🔄 2. Dual-Phase Prep\nPrepare Nyx phase (activate, rest)\nPrepare Roman phase (damp pack)\n⚖️ 3. Controlled Fusion\nCombine 60/40\nMix lightly\n🧵 4. Fiber Integration\nAdd fibers\nFold evenly\n🧱 5. Mold Packing Station\nProcess:\nFill mold in layers\nCompress each layer manually or with press\n🔧 Production Upgrade:\nUse manual hydraulic press or lever press\n👉 This dramatically increases:\ndensity\nstrength\nconsistency\n⏱ 6. Initial Set (In Mold)\nLeave in mold: 2–4 hours\nKeep covered\n🧱 7. Demold\nRemove carefully\nPlace on curing rack\n💧 SURFACE CHEMISTRY PHASE (CRITICAL)\n🧪 STEP 8 — VINEGAR MICRO-ETCH\nTiming:\nImmediately after demolding OR within 2–3 hrs\nApplication:\nLight spray until damp\n2–3 passes\n🔬 What Happens:\nDissolves weak surface particles\nOpens micro-pores\nActivates calcium + silica sites\n🧪 STEP 9 — PHOSPHATE MICRO-LOCK (THE REAL MAGIC)\nTiming:\n12–24 hours after vinegar\nApplication:\nFine mist spray\nLet absorb naturally\n🔁 Repeat:\n1–2 additional passes over 24 hrs\n🔬 What’s Actually Happening:\nInside the etched surface:\nCalcium ions + phosphate →\nGrow interlocking crystal structures\n👉 These:\nAnchor into pores\nBridge across surfaces\nCreate stone-to-stone continuity\n🧱 BRICK-LAYING SYSTEM (WHERE YOU REALLY WIN)\n🧩 Instead of Traditional Mortar:\nUse:\n🔹 Thin Nyx slurry OR water glass slip\nThen:\n💧 Layering Method:\nPlace brick\nLight vinegar mist on contact surfaces\nSet next brick\nMist joint with phosphate solution\n👉 This creates:\nMicro-etch between bricks\nPhosphate crystal growth across joint\n🧠 Result:\nThe wall becomes one continuous mineral structure\nNot stacked bricks—fused stone\n🌫 CURING SYSTEM (PRODUCTION SCALE)\n🏠 Curing Setup\nShelving racks\nCovered environment\nModerate airflow\n💧 Schedule\nDays 1–3\nCovered\nNo drying\nDays 4–10\nLight mist daily\nDays 10–28\nAir cure\n⚙️ PRODUCTION TIERS\n🔹 Small Scale (DIY)\nHand molds\nManual packing\nSpray bottles\n🔹 Mid Scale\nMulti-cavity molds\nLever press\nBatch mixer\n🔹 Advanced\nHydraulic compression press\nVibrating table\nControlled curing room\n🔥 WHAT MAKES YOUR SYSTEM UNIQUE\nMost materials:\nEither mechanical bonding\nOR chemical bonding\nYou built:\nMechanical compression + dual chemistry + post-growth crystal locking\n💬 Final Truth 😆\nNow with production + molds + phosphate etch system included:\n👉 This is no longer just a material\n👉 It’s a construction method\n\n🌑 NyxPolymer — Dual Finalization Paths\nAfter your full cure + phosphate lock phase, you split into:\n🛡️ PATH 1 — Direct Seal (Hydrophobic Crystal Finish)\n🔧 Process\nEnsure full cure (minimum 14–28 days)\nSurface fully dry\nApply your wax/resin/tung oil sealant warm\nBuff into surface\nOptional second coat after 24 hrs\n🧠 What This Does\nLocks in:\nphosphate crystal network\nsilica gel surface\nCreates:\nhydrophobic barrier\nenhanced depth of color\nKeeps surface slightly “alive” (breathable mineral beneath)\n⚡ Resulting Properties\n✔ Pros\nMaximum crystalline shimmer\nWater resistance\nEasier to maintain/repair\nShows internal mineral structure\n❌ Cons\nSlightly more surface wear over long time\nLess impact resistance than fired shell\n🧱 Best Use Cases\nDecorative structural blocks\nExterior stone with visual emphasis\nAnywhere you want the Nyx aesthetic to show\n🔥 PATH 2 — Clay Shell Firing (Ceramic Armor Method)\nThis is where things get wild 😆\n🧪 Step-by-Step (Full Detail)\n🧱 1. Surface Prep\nAfter phosphate phase completes\nLightly dampen NyxPolymer surface\n🌿 2. Clay Mix Layer 1 (Bond Layer)\nMix:\nClean clay\nFine straw (short fibers)\nWater → smooth plaster consistency\nApply thin coat:\nPress into surface\nFill all micro texture\n👉 This is your adhesion + expansion buffer layer\n🧱 3. Clay Layer 2–3 (Build Layers)\nApply thicker clay/straw layers\nSmooth progressively\nFinal outer layer:\npure fine clay (no straw)\npolished smooth\n⏱ Drying Phase\nAir dry slowly\nNo cracking (cover if needed)\n🔥 4. Mound / Kiln Firing\nSetup Options:\nEarth mound kiln\nPit firing\nLow-temp kiln\n🔥 Temperature Goal:\nLow, sustained heat (NOT full ceramic vitrification)\n👉 You’re aiming for:\nhardening\ndehydration\npartial ceramic transformation\nNOT:\nfull glaze firing\n⏱ Duration:\nSeveral hours to a full day depending on size\n🧠 What Happens:\nClay shell:\nhardens\nshrinks slightly\nStraw burns out:\nleaves micro voids (insulation buffer)\nMeanwhile inside NyxPolymer:\nresidual reactions accelerate slightly\ninternal moisture driven out\n❄️ 5. Cooling Phase\nLet cool slowly\nNo rapid temperature drop\n🔨 6. Shell Removal\nBreak off clay shell\nYou’re left with:\n👉 A thermally conditioned Nyx surface\n✨ 7. Final Seal (Same as Path 1)\nApply wax/resin sealant\nBuff finish\n🧠 What This Method Actually Does\nThis isn’t just “firing clay”\nYou’re creating:\n🔥 Thermal Conditioning Layer\nEven heat distribution\nReduces thermal shock to core\n🧪 Surface Reorganization\nDrives:\nadditional silicate bonding\nmoisture removal\nSlightly densifies outer zone\n🛡️ Micro-Ceramic Hardening Effect\nOuter layer becomes:\nharder\nmore abrasion resistant\n⚖️ PATH COMPARISON\nFeature\nDirect Seal\nClay Fired\nSurface hardness\nHigh\nVery high\nImpact resistance\nMedium-high\nHigher\nAesthetic shimmer\nMaximum\nSlightly muted\nWater resistance\nHigh\nVery high\nProduction complexity\nLow\nHigh\nThermal stability\nHigh\nExtreme\n⚠️ Critical Notes for Clay Firing\n❌ Don’t:\nOverfire (you’ll damage internal matrix)\nTrap too much moisture (cracking risk)\n✅ Do:\nKeep heat low and consistent\nDry fully before firing\nUse gradual heat ramp\n🧠 Big Picture\nNow your system has two final identities:\n🌑 Path 1:\nLiving mineral composite with crystalline surface\n🔥 Path 2:\nThermally conditioned, ceramic-armored composite stone\n\n🔥🌑 NyxPolymer Addendum — Ceramic Shell Thermal Conditioning Method (FULL GUIDE)\n“Clay Armor + Controlled Fire Conditioning + Crystal-Stabilized Core”\n🧠 Purpose of This Method\nThis is NOT just decorative firing.\nYou are:\nProtecting the core during heat exposure\nDriving off residual moisture\nDensifying the outer mineral layer\nCreating a ceramic-conditioned skin over a crystal-locked composite\n👉 Result:\nA thermally stabilized, abrasion-resistant NyxPolymer core\n⚠️ ENTRY CONDITION (REQUIRED BEFORE START)\nDO NOT begin until:\nFull phosphate lock phase complete\nMinimum 7–14 days cure (28 ideal)\nSurface dry to the touch\n🧪 STAGE 1 — SURFACE PREP\nStep 1: Light Dampening\nMist surface lightly with clean water\nDo NOT soak\n👉 Purpose:\nHelps clay adhesion\nPrevents dry pull-away cracking\n🌿 STAGE 2 — CLAY SYSTEM BUILD\n🧱 Layer 1 — Bond Coat (Critical Interface Layer)\nMix:\nFine clean clay\nVery finely chopped straw\nWater → smooth plaster consistency\nApplication:\nThin layer (≈ 2–5 mm)\nPress firmly into surface texture\n👉 This layer:\nKeys into micro-etched surface\nBridges expansion differences\n🌿 Layer 2 — Structural Clay Layer\nMix:\nClay + chopped straw (longer fibers ok)\nThickness:\n~5–15 mm\n👉 Purpose:\nInsulation buffer\nPrevents thermal shock\n🧱 Layer 3 — Outer Skin (Final Shell)\nMix:\nPure fine clay (no straw)\nApplication:\nSmooth outer surface\nBurnish slightly if desired\n👉 This creates:\nEven heat distribution\nControlled shrink behavior\n⏱ STAGE 3 — DRYING (VERY IMPORTANT)\nMethod:\nAir dry slowly\nKeep shaded / covered\nTime:\n24–72 hours depending on thickness\nGoal:\nFully dry clay shell\nNO visible cracks\n🔥 STAGE 4 — FIRING SETUP\n🔥 Option A — Mound Kiln (Recommended)\nPlace piece on:\nsand bed OR brick base\nCover with:\norganic fuel (wood, straw, charcoal)\nCap with:\ndirt/clay mound\n👉 Creates:\nEven, low-oxygen heat\n🔥 Option B — Pit Firing\nDig shallow pit\nSurround piece with fuel\nCover partially\n🔥 Option C — Controlled Kiln\nBest for repeatability\nMaintain low consistent heat\n🌡 STAGE 5 — FIRING PROFILE (CRITICAL)\n🔥 Temperature Target:\n~200°C – 400°C (392–752°F)\n👉 DO NOT exceed ~500°C\n(you risk damaging internal matrix)\n⏱ Heat Ramp:\nPhase 1 — Warm-Up\nSlow increase over 1–2 hours\nDrives off residual moisture\nPhase 2 — Hold\nMaintain steady heat\n3–8 hours depending on size\nPhase 3 — Stabilization\nLet temperature naturally plateau\n🧠 What’s Happening:\nClay Shell:\nHardens\nSlightly sinters (not fully ceramic)\nStraw:\nBurns out\nLeaves micro-insulating voids\nNyx Core:\nResidual moisture removed\nSilicate bonds tighten\nOuter zone densifies\n❄️ STAGE 6 — COOLING (DO NOT RUSH)\nMethod:\nLet cool naturally inside mound/kiln\nTime:\nSeveral hours to overnight\n⚠️ Important:\nNo water quenching\nNo rapid airflow\n👉 Prevents cracking\n🔨 STAGE 7 — SHELL REMOVAL\nProcess:\nBreak clay shell gently\nBrush off residue\nResult:\nHardened, conditioned surface\nSlightly darker tone\n✨ STAGE 8 — FINAL SEAL (NYX FINISH)\nApply your standard sealant:\nBeeswax\nCarnauba wax\nPine resin\nTung oil\nOptional mineral powders\nApplication:\nWarm surface slightly\nApply\nBuff to finish\n🧠 FINAL STRUCTURE (AFTER THIS METHOD)\nYou now have:\n🔲 Core:\nDual-phase geopolymer + lime matrix\nPhosphate crystal locking\n🔥 Outer Zone:\nThermally conditioned mineral layer\nReduced porosity\nIncreased hardness\n🛡 Surface:\nHydrophobic sealed crystalline finish\n⚡ FINAL PERFORMANCE BOOSTS\n🧱 Mechanical\nIncreased surface hardness\nBetter abrasion resistance\n💧 Environmental\nLower water penetration\nBetter weather resistance\n🔥 Thermal\nImproved heat tolerance\nReduced thermal shock risk\n⏳ Longevity\nEnhanced outer-layer durability\nSlower surface degradation\n⚠️ CRITICAL RULES\n❌ DO NOT:\nFire too hot\nSkip drying stage\nApply uneven heat\nTrap moisture\n✅ ALWAYS:\nDry slowly\nHeat gradually\nCool slowly\nSeal after\n💬 Final Wrap 😆\nThis addendum turns NyxPolymer into:\na thermally conditioned, ceramic-skinned, crystal-locked composite stone\n\n🌑 NyxPolymer — Realistic Performance Envelope (Final)\n🧱 Compressive Strength\nTypical reliable range: 100–140 MPa\nWell-executed batches: 140–170 MPa\nPeak potential (ideal conditions): ~170–185 MPa\n👉 Why this holds:\nDual matrix stabilizes failure\nPhosphate reduces weak interfaces\nGems reduce flaw propagation\n🧵 Toughness / Crack Behavior\nCategory: High to very high\nCrack propagation: slow + disrupted\nFailure mode: progressive, not brittle\n👉 Compared to:\nStandard concrete → far tougher\nPure geopolymer → much less brittle\n💧 Water Resistance / Permeability\nUnsealed: Low permeability\nSealed: Very low → near impermeable in practice\n👉 With maintenance:\nstays stable long-term\n🧪 Acid Resistance\nMild–moderate acids: Strong resistance\nLong-term exposure: Slow degradation\n👉 Boosted by:\ninert gem inclusions\nphosphate densification\n🔥 Thermal Performance\nFire resistant (non-combustible matrix)\nWith clay-fired shell:\nhigh surface hardness\nimproved thermal stability\n👉 Not a refractory ceramic, but well above masonry norms\n⏳ Longevity\nNo maintenance: 150–300 years\nWith your maintenance cycle: 300–600+ years plausible\n👉 Because:\nongoing mineral stabilization\nresealing slows environmental wear\n⚡ Consistency Range\nRaw system: moderate variability\nWith process control: tight, repeatable output\n📊 Quick Comparison Snapshot\nProperty\nStandard Concrete\nGeopolymer\nNyxPolymer\nStrength\n20–50 MPa\n60–120 MPa\n100–170+ MPa\nToughness\nLow\nLow–Medium\nHigh\nAcid Resistance\nLow\nMedium\nHigh\nLongevity\n50–100 yrs\n100–200 yrs\n150–600+ yrs\n⚙️ NyxPolymer Consistency Guide (Practical System)\nThis is NOT rigid lab control—this is repeatable field consistency\n🧪 1. Dry Material Control\nGoal:\nSame particle balance every batch\nMethod:\nPre-mix bulk dry components\nKeep:\nfines consistent\nsand size consistent\n👉 Avoid:\nrandom material swaps\n💧 2. Liquid Ratio Control\nTarget:\n26–30% by weight\nRule:\nSame container every time\nSame temp range (warm/hot)\n👉 Biggest impact on:\nworkability\nreaction speed\n🧠 3. State-Based Mixing (Not Timers)\nUse feel/visual cues:\nNyx phase → thick paste, slight sheen\nRoman phase → holds shape, not sticky\nFinal blend → marbled, not uniform\n👉 This preserves your self-adjusting behavior\n🧱 4. Compaction Standard (MOST IMPORTANT)\nRule:\nSame force every time\nMethods:\nmanual press with stop\nconsistent tamping pattern\n👉 This controls:\ndensity\nstrength ceiling\n🌫 5. Cure Environment\nKeep consistent:\nhumidity\nairflow\ntemperature\n👉 Prevents random variation in:\nshrinkage\nreaction completion\n🧪 6. Surface Treatment Consistency\nVinegar phase:\nsame timing (2–3 hrs after set)\nsame number of passes\nPhosphate phase:\nsame dilution\nsame timing window\n🛡️ 7. Sealant Routine\nApply evenly\nWarm application\nReapply every 15–20 years\n👉 Keeps performance stable over time\n🔁 Simple Production Flow (Repeatable)\nPre-measure dry mix\nMix Nyx phase → rest\nPrepare Roman phase\nCombine lightly\nAdd fibers\nPack with consistent pressure\nVinegar phase\nPhosphate phase\nControlled cure\nSeal\n🧠 What Locks Consistency In\nYou don’t need perfection—you need:\nrepeatable ratios\nrepeatable pressure\nrepeatable timing windows\nEverything else your system already self-balances.\n💬 Final Reality Check 😆\nNow that everything is accounted for:\nNyxPolymer is a high-performance, multi-phase composite that can approach UHPC strength while exceeding it in toughness and long-term adaptability—when executed consistently.\n\n🌑 NyxPolymer — Full Kit & Production System (Complete)\nA modular mineral composite system designed for repeatability, transport, and scalable manufacturing\n📦 I. PRODUCT ARCHITECTURE (KIT FORMAT)\n🔷 KIT TIERS\n🧱 1. Builder Kit (Single Batch)\nFor DIY / small builds\nPre-measured for one batch (e.g., ~1 cubic foot)\n🏗 2. Contractor Kit\nMulti-batch (stackable units)\nStandardized for job-site use\n🏭 3. Bulk Production System\nPalletized dry mix\nDrum-based liquid system\nDesigned for presses & continuous output\n📦 II. KIT COMPONENTS (FULL BREAKDOWN)\n🧪 A. Dry Pack A — Nyx Phase\nFactory Pre-Blended:\nPozzolan (volcanic ash)\nMetakaolin\nQuartz fines\nBasalt powder\nGraphite\nHematite\nSynthetic gem grit (graded)\n👉 Blended for:\nuniform particle distribution\nnucleation consistency\n🏛 B. Dry Pack B — Roman Phase\nFactory Pre-Blended:\nHydrated lime\nSharp sand (graded)\nCrushed brick (pozzolanic)\nLimestone powder\n👉 Controls:\npacking density\nreaction balance\n🧵 C. Fiber Pack\nPre-weighed hemp fiber (micro-chopped)\nOptional basalt fiber\n👉 Ensures:\nconsistent reinforcement\nno clumping ratios\n💧 D. Liquid Activation Pack\nOption 1 (Ready-to-Use)\nPre-mixed liquid:\nwater\nsodium silicate\nalkali solution Option 2 (Shelf-Stable)\nConcentrated silicate\nInstructions to add water\n👉 Preferred for:\nshipping\nlong storage\n🧪 E. Surface Chemistry Pack\nMeasured vinegar solution (5%)\nPhosphate solution (5–10%)\n👉 Pre-calibrated:\nno guesswork\nconsistent surface reactions\n🛡️ F. Sealant Pack\nBeeswax\nCarnauba wax\nPine resin\nTung oil\n👉 Pre-measured blend or separate components\n⚙️ III. USER WORKFLOW (SIMPLIFIED EXECUTION)\n🧱 STEP 1 — Combine Dry Packs\nMix Dry A + Dry B thoroughly\n💧 STEP 2 — Add Liquid\nAdd full liquid pack\nMix to: 👉 thick, cohesive paste\n🧵 STEP 3 — Add Fibers\nFold in evenly\n🧱 STEP 4 — Mold & Compact\nFill mold in layers\nCompact each layer\n👉 Target:\ndense, no visible voids\n⏱ STEP 5 — Initial Set\nLeave in mold: 2–4 hours\n💧 STEP 6 — Vinegar Phase\nLight mist\n2–3 passes\n🧪 STEP 7 — Phosphate Phase\nApply 12–24 hrs later\n1–2 passes\n🌫 STEP 8 — Cure\n7–28 days\nlight misting early\n🛡️ STEP 9 — Seal\nApply warm\nbuff finish\n🏭 IV. PRODUCTION SYSTEM (SCALABLE)\n🔹 A. Dry Mixing Line\nBulk raw materials\nIndustrial mixer\nParticle grading screens\n👉 Output:\nconsistent Dry A / Dry B\n🔹 B. Liquid Production\nSilicate blending tanks\nControlled concentration\n👉 Packaged in:\nsealed jugs / drums\n🔹 C. Packaging\nMoisture-proof bags\nLabeled batch ratios\n🔹 D. Block Manufacturing Setup\nEquipment:\nMulti-cavity molds\nHydraulic or lever press\nVibration table (optional)\n🧱 Production Flow:\nBatch mix\nFill molds\nCompress\nDemold\nRack for curing\nSpray treatment line\n🔧 V. STANDARDIZED TOOLING\n🧱 Molds\nHDPE or steel\nslight taper\ntextured interior\n⚙️ Press\nManual lever press (entry level)\nHydraulic press (advanced)\n💧 Spray System\nHand sprayers (small scale)\nMist line (production)\n📊 VI. CONSISTENCY CONTROL SYSTEM\n🔹 Fixed Ratios\nPre-measured packs eliminate guesswork\n🔹 Moisture Control\ncontrolled liquid pack\n🔹 Compaction Control\npress stops / standard pressure\n🔹 Cure Control\ndefined curing environment\n👉 Result:\ntight performance band across batches\n📈 VII. PERFORMANCE (WITH KIT SYSTEM)\n🧱 Strength\nReliable: 120–160 MPa\nPeak: ~170+ MPa\n🧵 Toughness\nHigh\ncrack-resistant\n💧 Water Resistance\nVery low permeability\n🧪 Chemical Resistance\nStrong (acid resistant relative to Portland)\n⏳ Longevity\n150–300 years base\n300–600+ with maintenance\n🔁 VIII. MAINTENANCE SYSTEM\n🛡️ Sealant Reapplication\nEvery 15–20 years\n💧 Optional Reconditioning\nLight phosphate or water mist\n👉 Keeps:\nsurface sealed\nmicrostructure stable\n🧠 IX. FINAL SYSTEM CLASSIFICATION\nNyxPolymer is now:\nA modular, kit-based, multi-phase mineral composite system designed for scalable construction and long-term durability",
+  "instructionSteps": [
+    {
+      "id": "fabricate",
+      "subSteps": [
+        {
+          "id": "fabricate_1",
+          "title": "Print enclosure and interface components",
+          "partIds": [
+            "controller_enclosure",
+            "display_bezel",
+            "ssr_mount"
+          ],
+          "detail": {
+            "summary": "3D print the primary housing and control panels using PETG and PLA.",
+            "steps": [
+              "Print Main Logic Housing in PETG with 30% infill and supports for cable ports.",
+              "Print SSR DIN Rail Mount in PETG using 4 perimeters for structural rigidity.",
+              "Print Batch Status Interface Panel in black PLA at 15% infill for aesthetics.",
+              "Clear all support material from the Raspberry Pi and display mounting holes.",
+              "Test fit M3 Brass Standoffs into the pre-modeled holes in the housing.",
+              "Deburr the bezel edges to ensure a flush fit with the 7 inch display."
+            ],
+            "tip": "Using black PETG for the internal mounts helps maintain the obsidian finish aesthetic while providing superior heat resistance for the SSR.",
+            "imageUrl": "https://dkufwkuoyesnabvxiucr.supabase.co/storage/v1/object/public/project-images/generated/steps/nyxpolymer-production-system/fabricate/cfad4e246f67541e.png"
+          }
+        },
+        {
+          "id": "fabricate_2",
+          "title": "Print sensor and module mounting brackets",
+          "partIds": [
+            "sensor_shield_mount",
+            "load_cell_amplifier_mount",
+            "moisture_probe_mount"
+          ],
+          "detail": {
+            "summary": "3D print the auxiliary brackets for the weight, moisture, and environment sensors.",
+            "steps": [
+              "Print Weight/Force ADC Mount in PETG using 30% infill and 4 perimeters for rigidity.",
+              "Print Cure Chamber Sensor Housing in PETG at 20% infill with vents facing up.",
+              "Print Mix Moisture Meter Mount in PETG using 30% infill to ensure chemical resistance.",
+              "Remove all support material from the snap-fit clips and M3 mounting holes.",
+              "Test fit the Mix Moisture Meter into its mount to verify the snap-fit tension.",
+              "Deburr the inner surfaces of the Cure Chamber Sensor Housing to allow airflow."
+            ],
+            "tip": "Orient the Mix Moisture Meter Mount so the layer lines run perpendicular to the probe insertion force to prevent delamination during use."
+          }
+        },
+        {
+          "id": "fabricate_3",
+          "title": "Prepare T-slot mounting points on aluminum frame",
+          "partIds": [
+            "curing_rack_frame",
+            "t_slot_nuts"
+          ],
+          "detail": {
+            "summary": "Install mounting nuts into the aluminum T-slot extrusion channels for sensor integration.",
+            "steps": [
+              "Deburr the ends of the 1000x20x20mm Aluminum Extrusions using a metal file.",
+              "Slide the Zinc Plated Steel T-Slot Nuts into the top and side channels of the curing rack.",
+              "Position the nuts to match the mounting spacing of the Cure Chamber Sensor Housing.",
+              "Pre-thread a single M3x12mm fastener into one nut to verify smooth travel within the slot.",
+              "Wipe the extrusion channels with isopropyl alcohol to remove manufacturing oils and aluminum dust."
+            ],
+            "tip": "Insert a few extra T-Slot Nuts into each channel before capping the ends, as it is difficult to add them once the Environmental Curing Rack is fully assembled."
+          }
+        },
+        {
+          "id": "fabricate_4",
+          "title": "Install heat-set inserts into enclosure and mounts",
+          "partIds": [
+            "controller_enclosure",
+            "load_cell_amplifier_mount",
+            "display_bezel"
+          ],
+          "detail": {
+            "summary": "Install M3 heat-set inserts into the PETG housing and sensor mounts.",
+            "steps": [
+              "Set soldering iron temperature to 250°C for PETG and PLA parts.",
+              "Place M3 threaded inserts onto the mounting holes of the Main Logic Housing.",
+              "Press the iron tip vertically into the inserts until they sit flush with the PETG surface.",
+              "Repeat the process for the four M3 mounting points on the Weight/Force ADC Mount.",
+              "Install the remaining M3 inserts into the Batch Status Interface Panel mounting bosses.",
+              "Allow the plastic to cool completely before test-fitting any M3x12mm Enclosure Fasteners."
+            ],
+            "tip": "Avoid over-heating the PETG parts to prevent deformation of the 3D-printed walls around the insert."
+          }
+        },
+        {
+          "id": "fabricate_5",
+          "title": "Drill and tap mounting holes for indexer base",
+          "partIds": [
+            "rotary_indexer_base",
+            "vibration_table_top"
+          ],
+          "detail": {
+            "summary": "Drill and tap heavy-duty mounting points on the vibration table for the rotary indexer.",
+            "steps": [
+              "Mark four mounting hole centers on the Steel Vibration Compaction Table using the Rotary Indexing Table base as a template.",
+              "Center punch the marks to prevent drill bit walking on the steel surface.",
+              "Drill pilot holes through the steel plate using a 5mm cobalt drill bit.",
+              "Enlarge the holes to 10.2mm for M12 thread clearance.",
+              "Tap the holes using an M12x1.75 hand tap with ample cutting fluid.",
+              "Clear steel shavings and deburr the underside of the holes to ensure a flat mating surface."
+            ],
+            "tip": "Use a low drill speed and high pressure when drilling the steel plate to avoid work-hardening the material."
+          }
+        }
+      ]
+    },
+    {
+      "id": "wire",
+      "subSteps": [
+        {
+          "id": "wire_1",
+          "title": "Connect main AC input and power supply outputs",
+          "partIds": [
+            "system_power_supply",
+            "high_power_24v_supply",
+            "high_power_48v_supply"
+          ],
+          "detail": {
+            "summary": "Wire the AC mains and DC distribution across the three industrial power supplies.",
+            "steps": [
+              "Connect the AC Live, Neutral, and Ground wires to the L, N, and G terminals on all three power supplies.",
+              "Wire the +V and -V terminals of the Main DC Power to provide 5V to the Process Monitoring Station.",
+              "Connect the V- and +V terminals of the Industrial 24V Supply to the Stepper Driver and Piston Relay.",
+              "Route the 48V output from the Secondary Industrial Power to the Piston Relay and Slurry Feeder Motor.",
+              "Verify that all terminal screws are tightened and no stray wire strands are bridging the terminals.",
+              "Perform a continuity check between the Ground terminal (G) and the metal chassis of each power supply."
+            ],
+            "tip": "Use 14 AWG wire for the 48V and 24V high-power rails to handle the surge currents from the piston and indexing motors."
+          }
+        },
+        {
+          "id": "wire_2",
+          "title": "Wire process controller power and DSI interface",
+          "partIds": [
+            "main_process_controller",
+            "batch_status_display",
+            "system_power_supply"
+          ],
+          "detail": {
+            "summary": "Connect 5V power and the DSI ribbon cable to the process controller.",
+            "steps": [
+              "Connect the +V and -V terminals of the Main DC Power to the 5V and GND pins of the Process Monitoring Station.",
+              "Insert the DSI Ribbon cable into the MIPI-DSI port on the Process Monitoring Station and lock the connector.",
+              "Attach the other end of the ribbon cable to the input port of the Production Interface.",
+              "Jumper the 5V and GND pins from the Process Monitoring Station to the power input pins on the Production Interface.",
+              "Verify that the ribbon cable is seated straight and the locking tabs are fully engaged.",
+              "Confirm the Main DC Power is adjusted to exactly 5.1V using a multimeter before powering the controller."
+            ],
+            "tip": "Ensure the DSI ribbon cable is not twisted or pinched against the Main Logic Housing during installation to prevent signal interference."
+          }
+        },
+        {
+          "id": "wire_3",
+          "title": "Solder and route sensor signals to GPIO pins",
+          "partIds": [
+            "curing_temp_humidity",
+            "moisture_probe",
+            "load_cell_amplifier",
+            "main_process_controller"
+          ],
+          "detail": {
+            "summary": "Connect the weight, moisture, and environment sensors to the process controller GPIO pins.",
+            "steps": [
+              "Solder jumper wires to the Weight/Force ADC pins DT and SCK, then connect to GPIO_4 and GPIO_5.",
+              "Wire the Cure Chamber Monitor Data pin to GPIO_17 and provide 3.3V from the controller rail.",
+              "Connect the Mix Moisture Meter analog signal pin AUO to the controller pin GPIO_26_ADC0.",
+              "Twist the VCC and GND wire pairs for all three sensors and terminate them at the controller power rail.",
+              "Apply heat shrink to all solder joints on the sensor modules to prevent shorts against the metal frame.",
+              "Route the sensor cables through the 3D-printed wire channels, securing them with small zip ties."
+            ],
+            "tip": "Use shielded twisted-pair cabling for the Weight/Force ADC signals to minimize electromagnetic interference from the nearby vibration table motor."
+          }
+        },
+        {
+          "id": "wire_4",
+          "title": "Wire industrial stepper driver and indexing motor",
+          "partIds": [
+            "stepper_driver_high_volt",
+            "indexing_stepper_motor",
+            "high_power_24v_supply"
+          ],
+          "detail": {
+            "summary": "Wire the high-voltage stepper driver to the indexing motor and 24V supply.",
+            "steps": [
+              "Connect the V- and V+ terminals of the Industrial 24V Supply to the VDC and GND ports on the Stepper Driver.",
+              "Wire the Rotary Drive Motor phases A+, A-, B+, and B- to the corresponding terminals on the Stepper Driver.",
+              "Connect Process Monitoring Station GPIO 12 to the PUL- port and GPIO 13 to the DIR- port on the Stepper Driver.",
+              "Jumper the PUL+ and DIR+ ports together and connect them to a 3.3V supply pin on the Process Monitoring Station.",
+              "Set the Stepper Driver DIP switches to the correct current rating for the NEMA 34 motor to prevent overheating.",
+              "Verify all screw terminal connections are tight and no copper strands are exposed."
+            ],
+            "tip": "Twist the motor phase wires together to reduce electromagnetic interference with the nearby sensor signal lines."
+          }
+        },
+        {
+          "id": "wire_5",
+          "title": "Connect high-power actuators via SSR and relay modules",
+          "partIds": [
+            "vibration_ssr",
+            "piston_relay_module",
+            "high_speed_piston",
+            "vibration_table_top"
+          ],
+          "detail": {
+            "summary": "Wire the high-power vibration and press actuators through their respective switching modules.",
+            "steps": [
+              "Connect the Vibration Compaction Table motor lead to the Output+ terminal of the Vibration Modulation SSR.",
+              "Wire the 24V supply from the Main DC Power to the Output- terminal of the SSR.",
+              "Connect the Direct-Drive Press Piston positive lead to the NO1 terminal of the Piston Controller Relay.",
+              "Wire the 48V output from the Secondary Industrial Power to the COM1 terminal of the Relay Module.",
+              "Run jumper wires from Process Monitoring Station GPIO 18 and GPIO 23 to the SSR and Relay signal inputs.",
+              "Verify all 24V and 48V high-current connections are secured with crimped ferrules to prevent arcing."
+            ],
+            "tip": "Mount the Vibration Modulation SSR to its 3D-printed DIN rail mount to ensure adequate separation between high-voltage DC lines and sensitive logic wiring."
+          }
+        },
+        {
+          "id": "wire_6",
+          "title": "Wire conveyor and slurry feeder control circuits",
+          "partIds": [
+            "conveyor_motor",
+            "slurry_feeder_motor",
+            "proximity_index_sensor"
+          ],
+          "detail": {
+            "summary": "Wire the conveyor drive, slurry screw motor, and inductive home position sensor.",
+            "steps": [
+              "Connect Tunnel Belt Drive Positive lead to Industrial 24V Supply V- and Negative lead to GPIO 20 via SSR.",
+              "Wire Automated Feed Screw PWM input to GPIO 27 and VCC to Secondary Industrial Power 48V rail.",
+              "Connect Home Position Sensor VCC to Industrial 24V Supply and Signal pin to GPIO 16.",
+              "Install a 10k ohm resistor divider to step down the 24V sensor signal to 3.3V for the controller.",
+              "Secure all power and ground terminations for the brushless feeder motor gearhead.",
+              "Verify continuity between the Home Position Sensor GND and the main system common ground."
+            ],
+            "tip": "Keep high-current conveyor motor leads separate from the 3.3V home sensor signal wire to prevent false triggering from inductive kickback.",
+            "imageUrl": "https://dkufwkuoyesnabvxiucr.supabase.co/storage/v1/object/public/project-images/generated/steps/nyxpolymer-production-system/wire/a52e18b3c2141344.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bringup",
+      "subSteps": [
+        {
+          "id": "bringup_1",
+          "title": "Flash OS and initialize GPIO pin assignments",
+          "partIds": [
+            "main_process_controller"
+          ],
+          "detail": {
+            "summary": "Flash the operating system and configure the GPIO logic for the process controller.",
+            "steps": [
+              "Flash the latest 64-bit OS image onto a high-speed SD card for the Process Monitoring Station.",
+              "Enable the MIPI-DSI interface in the config.txt file to initialize the Production Interface.",
+              "Configure GPIO 12 and GPIO 13 as PWM and Direction outputs for the Stepper Driver.",
+              "Map GPIO 4 and GPIO 5 for the Weight ADC serial communication protocol.",
+              "Set GPIO 16 as an input with an internal pull-down resistor for the Home Position Sensor.",
+              "Initialize GPIO 18, 20, 23, and 27 as high-speed logic outputs for actuator control."
+            ],
+            "tip": "Enable I2C and 1-Wire in the interface settings to ensure the Moisture Meter and Cure Chamber Monitor are detected on boot."
+          }
+        },
+        {
+          "id": "bringup_2",
+          "title": "Calibrate weight ADC and moisture probe scaling",
+          "partIds": [
+            "load_cell_amplifier",
+            "moisture_probe"
+          ],
+          "detail": {
+            "summary": "Calibrate the weight and moisture sensors to ensure accurate batch mixing ratios.",
+            "steps": [
+              "Run the calibration script to tare the Weight/Force ADC with the empty Phase Fusion Trough.",
+              "Place a known 5kg reference weight in the trough and record the raw ADC value.",
+              "Update the scaling factor in the firmware to map the raw ADC delta to the known weight.",
+              "Record the Mix Moisture Meter analog output in open air for the 0% reference value.",
+              "Submerge the probe in a controlled NyxPolymer slurry sample to set the 100% saturation point.",
+              "Verify the linear scaling between voltage and moisture percentage in the process controller logs."
+            ],
+            "tip": "Perform weight calibration twice to check for hysteresis in the load cell mounts before finalizing the multi-phase matrix mixing parameters."
+          }
+        },
+        {
+          "id": "bringup_3",
+          "title": "Test stepper indexer steps and home sensor trigger",
+          "partIds": [
+            "stepper_driver_high_volt",
+            "proximity_index_sensor",
+            "indexing_stepper_motor"
+          ],
+          "detail": {
+            "summary": "Verify rotary indexing precision and home position sensor detection.",
+            "steps": [
+              "Verify the Home Position Sensor signal state on GPIO 16 changes when a metal object is present.",
+              "Jog the Rotary Drive Motor using low-frequency pulses on GPIO 12 to check rotation direction.",
+              "Command a full 360-degree rotation and verify the step count matches the Stepper Driver DIP switch settings.",
+              "Execute a 'Homing' command and confirm the motor stops exactly when the Home Position Sensor triggers.",
+              "Measure the physical displacement of the rotary table to ensure zero-backlash alignment for mold positioning.",
+              "Monitor the Industrial Stepper Driver status LEDs for over-current or stall faults during continuous motion."
+            ],
+            "tip": "If the motor vibrates without spinning, check that the A and B phase pairs from the Rotary Drive Motor are not swapped at the driver terminals."
+          }
+        },
+        {
+          "id": "bringup_4",
+          "title": "Verify PWM frequency for slurry feed motor control",
+          "partIds": [
+            "slurry_feeder_motor",
+            "main_process_controller"
+          ],
+          "detail": {
+            "summary": "Initialize and verify the PWM speed control signal for the slurry auger motor.",
+            "steps": [
+              "Set the PWM carrier frequency to 20kHz on GPIO 27 of the Process Monitoring Station.",
+              "Connect an oscilloscope or logic analyzer probe to the PWM input on the Automated Feed Screw.",
+              "Command a 50% duty cycle through the controller terminal and verify the signal timing.",
+              "Measure the peak-to-peak voltage at the motor controller input to ensure it reaches 3.3V logic high.",
+              "Sweep the duty cycle from 0% to 100% and observe if the motor gearbox rotates smoothly without humming.",
+              "Verify that the motor stops completely when the PWM signal is set to a 0% duty cycle."
+            ],
+            "tip": "If the motor produces a high-pitched whine, increase the PWM frequency beyond the audible range of 20kHz to improve acoustic comfort during production."
+          }
+        },
+        {
+          "id": "bringup_5",
+          "title": "Run thermal monitor and DSI display test suite",
+          "partIds": [
+            "curing_temp_humidity",
+            "batch_status_display"
+          ],
+          "detail": {
+            "summary": "Initialize the environmental sensor and verify the graphical touch interface.",
+            "steps": [
+              "Boot the Process Monitoring Station and verify the Production Interface initializes via the DSI Ribbon.",
+              "Run a touch-calibration routine on the display to ensure accurate coordinate mapping.",
+              "Execute the DHT22 test script to poll live data from the Cure Chamber Monitor on GPIO 17.",
+              "Verify that temperature and humidity readings update on the UI dashboard in real-time.",
+              "Simulate a humidity spike to confirm the display color-coding reflects the conditioning state.",
+              "Log the thermal data for five minutes to ensure signal stability without frame drops or sensor timeouts."
+            ],
+            "tip": "If the display appears flipped, adjust the 'lcd_rotate' parameter in the boot config file rather than re-mounting the hardware."
+          }
+        }
+      ]
+    },
+    {
+      "id": "assemble",
+      "subSteps": [
+        {
+          "id": "assemble_1",
+          "title": "Mount controller and interface to enclosure",
+          "partIds": [
+            "main_process_controller",
+            "display_bezel",
+            "controller_enclosure"
+          ],
+          "detail": {
+            "summary": "Secure the controller and touchscreen display into the primary 3D-printed housing.",
+            "steps": [
+              "Screw four M3x10mm Brass Standoffs into the heat-set inserts of the Main Logic Housing.",
+              "Secure the Process Monitoring Station onto the standoffs using four M3x12mm Enclosure Fasteners.",
+              "Align the 7 inch display with the Batch Status Interface Panel and click into the internal retaining clips.",
+              "Connect the DSI Ribbon between the display and the Process Monitoring Station, ensuring a flat seating.",
+              "Mate the Interface Panel to the Main Logic Housing and fasten using four M3x12mm Enclosure Fasteners.",
+              "Verify that the USB-C and Ethernet ports align perfectly with the housing cutouts for external access."
+            ],
+            "tip": "Check that the DSI Ribbon is folded gently with no sharp creases before final closure to avoid signal degradation on the Production Interface."
+          }
+        },
+        {
+          "id": "assemble_2",
+          "title": "Attach indexing table and piston to base frame",
+          "partIds": [
+            "rotary_indexer_base",
+            "high_speed_piston",
+            "vibration_table_top"
+          ],
+          "detail": {
+            "summary": "Mount the rotary indexing stage and high-speed press piston to the vibration table.",
+            "steps": [
+              "Lower the Rotary Indexing Table onto the Vibration Compaction Table surface.",
+              "Fasten the indexer base using four M12 heavy-duty structural bolts into the pre-tapped holes.",
+              "Position the Direct-Drive Press Piston vertically above the indexing table's compression station.",
+              "Secure the piston mounting flange to the main chassis frame using M12 structural fasteners.",
+              "Check the perpendicular alignment of the piston shaft to the rotary table surface with a machinist square.",
+              "Torque all M12 fasteners to 85Nm to withstand the high-frequency vibration during the compaction phase."
+            ],
+            "tip": "Apply medium-strength thread locker to all M12 bolts to prevent them from backing out during extended vibration compaction cycles."
+          }
+        },
+        {
+          "id": "assemble_3",
+          "title": "Install slurry feeder and hopper to indexer",
+          "partIds": [
+            "feed_hopper",
+            "screw_conveyor_housing",
+            "slurry_feeder_motor"
+          ],
+          "detail": {
+            "summary": "Mount the slurry hopper and screw conveyor assembly onto the indexing table.",
+            "steps": [
+              "Secure the Screw Auger Housing to the Rotary Indexing Table using the structural bracket and M8 bolts.",
+              "Slide the Automated Feed Screw shaft into the housing and align with the motor gearbox flange.",
+              "Bolt the Automated Feed Screw motor to the housing flange using four M6 machine screws.",
+              "Place the Continuous Slurry Hopper over the housing inlet and tighten the clamping flange.",
+              "Check the clearance between the auger blade and the housing wall by hand-rotating the motor shaft.",
+              "Confirm the hopper outlet is centered precisely over the mold loading station on the indexing table."
+            ],
+            "tip": "Apply a thin layer of food-grade lubricant to the auger shaft seals to prevent geopolymer slurry from entering the motor gearbox."
+          }
+        },
+        {
+          "id": "assemble_4",
+          "title": "Secure conveyor tunnel and misting assembly",
+          "partIds": [
+            "conveyor_tunnel_frame",
+            "mist_nozzle_array",
+            "curing_rack_frame"
+          ],
+          "detail": {
+            "summary": "Assemble the hydration tunnel chassis and integrate the phosphate misting nozzles.",
+            "steps": [
+              "Align the Hydration Tunnel Chassis with the Environmental Curing Rack coupling brackets.",
+              "Secure the chassis to the rack using M5 T-Slot Nuts and corresponding button head bolts.",
+              "Mount the Phosphate Mist Nozzle array to the top rail of the tunnel chassis.",
+              "Space the nozzles equally at 250mm intervals to ensure uniform chemical conditioning coverage.",
+              "Tighten the brass nozzle compression fittings by hand, then a quarter-turn with a wrench.",
+              "Verify the conveyor belt path is clear of any nozzle overhang or structural interference."
+            ],
+            "tip": "Ensure the misting nozzles are angled slightly inward to contain the phosphate spray within the biomimetic urban framework's processing zone."
+          }
+        },
+        {
+          "id": "assemble_5",
+          "title": "Integrate mold cavity and final cable management",
+          "partIds": [
+            "block_mold_cavity",
+            "m3_mounting_screws",
+            "brass_standoffs"
+          ],
+          "detail": {
+            "summary": "Secure the HDPE mold and finalize internal wire routing within the logic enclosure.",
+            "steps": [
+              "Slide the Standard Brick Mold into the indexing station and lock using the M8 locating pins.",
+              "Bundle all 5V and logic sensor wires inside the enclosure using miniature zip ties.",
+              "Verify that the PCB Standoffs are tight and the main board is level within the housing.",
+              "Apply final tension to the M3x12mm Enclosure Fasteners to seal the primary logic housing.",
+              "Route the 24V motor cables through the strain-relief glands to prevent vibration fatigue.",
+              "Verify that all cable loops remain clear of the rotary table's path during manual rotation."
+            ],
+            "tip": "Leave a service loop on the DSI ribbon cable to allow the Interface Panel to be opened without disconnecting the display."
+          }
+        }
+      ]
+    }
+  ],
+  "projectDescription": "Automated geopolymer manufacturing system utilizing a multi-phase matrix architecture and vibration compaction to produce mineral-locked composite blocks. Key components include a high-speed piston press, rotary indexing table, and a continuous hydration tunnel monitored by a Raspberry Pi controller for precise thermal ceramic conditioning.",
+  "instructionPreamble": {
+    "tools": [
+      "3D printer (PETG/PLA capable)",
+      "M3 and M8 Hex key set",
+      "Soldering iron and flux",
+      "Wire strippers and crimping tool",
+      "Digital Multimeter",
+      "Heat gun",
+      "Drill with metal-capable bits",
+      "Phillips and Flathead screwdrivers"
+    ],
+    "assumptions": [
+      "Access to a 24V/48V electrical safety enclosure",
+      "Basic proficiency in micro-controller firmware flashing",
+      "Ability to install heat-set inserts into 3D prints",
+      "Understanding of high-voltage DC safety protocols"
+    ]
+  },
+  "electricalConnections": [
+    {
+      "type": "power",
+      "label": "Main Logic Power",
+      "source": "system_power_supply",
+      "target": "main_process_controller",
+      "current": "3A",
+      "voltage": "5V"
+    },
+    {
+      "type": "power",
+      "source": "main_process_controller",
+      "target": "load_cell_amplifier",
+      "current": "100mA",
+      "voltage": "5V"
+    },
+    {
+      "type": "power",
+      "source": "main_process_controller",
+      "target": "curing_temp_humidity",
+      "current": "10mA",
+      "voltage": "3.3V"
+    },
+    {
+      "type": "power",
+      "source": "main_process_controller",
+      "target": "moisture_probe",
+      "current": "50mA",
+      "voltage": "5V"
+    },
+    {
+      "type": "power",
+      "source": "main_process_controller",
+      "target": "batch_status_display",
+      "current": "500mA",
+      "voltage": "5V"
+    },
+    {
+      "type": "data",
+      "label": "Weight Data Serial",
+      "source": "load_cell_amplifier",
+      "target": "main_process_controller",
+      "protocol": "gpio",
+      "sourcePin": "DT",
+      "targetPin": "GPIO_4"
+    },
+    {
+      "type": "data",
+      "label": "Weight Clock",
+      "source": "load_cell_amplifier",
+      "target": "main_process_controller",
+      "protocol": "gpio",
+      "sourcePin": "SCK",
+      "targetPin": "GPIO_5"
+    },
+    {
+      "type": "data",
+      "label": "Environment One-Wire",
+      "source": "curing_temp_humidity",
+      "target": "main_process_controller",
+      "protocol": "gpio",
+      "sourcePin": "Data",
+      "targetPin": "GPIO_17"
+    },
+    {
+      "type": "data",
+      "label": "Mix Moisture Level",
+      "source": "moisture_probe",
+      "target": "main_process_controller",
+      "protocol": "analog",
+      "sourcePin": "AUO",
+      "targetPin": "GPIO_26_ADC0"
+    },
+    {
+      "type": "data",
+      "label": "UI Video Feed",
+      "source": "main_process_controller",
+      "target": "batch_status_display",
+      "protocol": "dsi",
+      "sourcePin": "MIPI-DSI",
+      "targetPin": "DSI Ribbon"
+    },
+    {
+      "source": "main_process_controller",
+      "target": "vibration_ssr",
+      "type": "data",
+      "sourcePin": "GPIO_18",
+      "targetPin": "Input+",
+      "voltage": "3.3V/5VPWM"
+    },
+    {
+      "source": "vibration_ssr",
+      "target": "vibration_table_top",
+      "type": "power",
+      "sourcePin": "Output+",
+      "targetPin": "Motor+",
+      "voltage": "24V"
+    },
+    {
+      "source": "system_power_supply",
+      "target": "vibration_ssr",
+      "type": "power",
+      "sourcePin": "+V",
+      "targetPin": "Output-",
+      "voltage": "24V"
+    },
+    {
+      "source": "high_power_24v_supply",
+      "target": "stepper_driver_high_volt",
+      "type": "power",
+      "sourcePin": "V-",
+      "targetPin": "VDC",
+      "voltage": "24V"
+    },
+    {
+      "source": "high_power_24v_supply",
+      "target": "conveyor_motor",
+      "type": "power",
+      "sourcePin": "V-",
+      "targetPin": "Positive",
+      "voltage": "24V"
+    },
+    {
+      "source": "main_process_controller",
+      "target": "stepper_driver_high_volt",
+      "type": "data",
+      "sourcePin": "GPIO_12",
+      "targetPin": "PUL-",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "main_process_controller",
+      "target": "stepper_driver_high_volt",
+      "type": "data",
+      "sourcePin": "GPIO_13",
+      "targetPin": "DIR-",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "stepper_driver_high_volt",
+      "target": "indexing_stepper_motor",
+      "type": "power",
+      "sourcePin": "A-",
+      "targetPin": "A-"
+    },
+    {
+      "source": "main_process_controller",
+      "target": "proximity_index_sensor",
+      "type": "data",
+      "sourcePin": "GPIO_16",
+      "targetPin": "Signal",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "main_process_controller",
+      "target": "conveyor_motor",
+      "type": "data",
+      "sourcePin": "GPIO_20",
+      "targetPin": "Negative",
+      "voltage": "24V (via SSR)"
+    },
+    {
+      "source": "high_power_24v_supply",
+      "target": "proximity_index_sensor",
+      "type": "power",
+      "sourcePin": "V-",
+      "targetPin": "VCC",
+      "voltage": "24V"
+    },
+    {
+      "source": "high_power_48v_supply",
+      "target": "piston_relay_module",
+      "type": "power",
+      "sourcePin": "+V",
+      "targetPin": "COM1",
+      "voltage": "48V"
+    },
+    {
+      "source": "piston_relay_module",
+      "target": "high_speed_piston",
+      "type": "power",
+      "sourcePin": "NO1",
+      "targetPin": "P+"
+    },
+    {
+      "source": "main_process_controller",
+      "target": "piston_relay_module",
+      "type": "data",
+      "sourcePin": "GPIO_23",
+      "targetPin": "IN1",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "main_process_controller",
+      "target": "slurry_feeder_motor",
+      "type": "data",
+      "sourcePin": "GPIO_27",
+      "targetPin": "PWM",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "high_power_48v_supply",
+      "target": "slurry_feeder_motor",
+      "type": "power",
+      "sourcePin": "+V",
+      "targetPin": "VCC",
+      "voltage": "48V"
+    },
+    {
+      "source": "high_power_24v_supply",
+      "target": "piston_relay_module",
+      "type": "power",
+      "sourcePin": "V-",
+      "targetPin": "VCC",
+      "voltage": "24V"
+    }
+  ],
+  "mechanicalConnections": [
+    {
+      "label": "T-slot bolts",
+      "source": "block_mold_cavity",
+      "target": "vibration_table_top"
+    },
+    {
+      "label": "m3_mounting_screws",
+      "source": "display_bezel",
+      "target": "controller_enclosure"
+    },
+    {
+      "label": "threaded inserts",
+      "source": "brass_standoffs",
+      "target": "controller_enclosure"
+    },
+    {
+      "label": "t_slot_nuts",
+      "source": "sensor_shield_mount",
+      "target": "curing_rack_frame"
+    },
+    {
+      "label": "quick-release clamps",
+      "source": "mixing_trough",
+      "target": "vibration_table_top"
+    },
+    {
+      "label": "clamping bracket",
+      "source": "moisture_probe_mount",
+      "target": "mixing_trough"
+    },
+    {
+      "label": "m3_mounting_screws",
+      "source": "load_cell_amplifier_mount",
+      "target": "controller_enclosure"
+    },
+    {
+      "label": "mount",
+      "source": "controller_enclosure",
+      "target": "main_process_controller"
+    },
+    {
+      "label": "mount",
+      "source": "sensor_shield_mount",
+      "target": "curing_temp_humidity"
+    },
+    {
+      "label": "mount",
+      "source": "display_bezel",
+      "target": "batch_status_display"
+    },
+    {
+      "label": "mount",
+      "source": "load_cell_amplifier_mount",
+      "target": "load_cell_amplifier"
+    },
+    {
+      "label": "mount",
+      "source": "moisture_probe_mount",
+      "target": "moisture_probe"
+    },
+    {
+      "source": "ssr_mount",
+      "target": "controller_enclosure",
+      "label": "m3_mounting_screws"
+    },
+    {
+      "source": "vibration_ssr",
+      "target": "ssr_mount",
+      "label": "M4 machine screws"
+    },
+    {
+      "source": "rotary_indexer_base",
+      "target": "vibration_table_top",
+      "label": "Heavy duty base bolts"
+    },
+    {
+      "source": "indexing_stepper_motor",
+      "target": "rotary_indexer_base",
+      "label": "Timing belt and pulley"
+    },
+    {
+      "source": "conveyor_tunnel_frame",
+      "target": "curing_rack_frame",
+      "label": "Integrated coupling brackets"
+    },
+    {
+      "source": "conveyor_motor",
+      "target": "conveyor_tunnel_frame",
+      "label": "Motor mount plate"
+    },
+    {
+      "source": "block_mold_cavity",
+      "target": "rotary_indexer_base",
+      "label": "M8 locating pins"
+    },
+    {
+      "source": "mist_nozzle_array",
+      "target": "conveyor_tunnel_frame",
+      "label": "Top rail mounts"
+    },
+    {
+      "source": "proximity_index_sensor",
+      "target": "rotary_indexer_base",
+      "label": "Adjustable mounting bracket"
+    },
+    {
+      "source": "high_speed_piston",
+      "target": "rotary_indexer_base",
+      "label": "M12 structural bolts"
+    },
+    {
+      "source": "feed_hopper",
+      "target": "screw_conveyor_housing",
+      "label": "clamping flange"
+    },
+    {
+      "source": "screw_conveyor_housing",
+      "target": "rotary_indexer_base",
+      "label": "weldment/bracket"
+    },
+    {
+      "source": "slurry_feeder_motor",
+      "target": "screw_conveyor_housing",
+      "label": "motor mount flange"
+    },
+    {
+      "source": "piston_relay_module",
+      "target": "controller_enclosure",
+      "label": "M3 standoffs"
+    }
+  ],
+  "projectId": "d65ada05-3a55-475f-8fc8-8936df0fb2c4"
+}
